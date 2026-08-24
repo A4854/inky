@@ -1,8 +1,11 @@
 const fs = require('fs');
 const path = require('path');
 const { exec } = require('child_process');
-const packager = require('@electron/packager');
-const appdmg = process.platform == "darwin" ? require('appdmg') : null;
+// const packager = require('@electron/packager');
+const { packager } = require('@electron/packager');
+// const appdmg = process.platform == "darwin" ? require('appdmg') : null;
+const appdmg = require('electron-installer-dmg');
+
 
 const allPlatforms = ["mac", "win32", "win64", "linux"];
 
@@ -63,30 +66,50 @@ function deleteAtPath(relativePath) {
 }
 
 // Make DMG on Mac
+// async function makeDMG() {
+//     return new Promise((resolve, reject) => {
+//         const ee = appdmg({ 
+//             source: path.normalize("../resources/appdmg.json"), 
+//             target: path.normalize("../ReleaseUpload/Inky.dmg")
+//         });
+        
+//         ee.on('progress', function (info) {
+//             if( info.type == "step-begin" ) {
+//                 console.log(`[${info.current}/${info.total}]: ${info.title}`)
+//             }
+//         });
+        
+//         ee.on('finish', function () {
+//             console.log("Successfully created Inky.dmg");
+//             resolve();
+//         });
+        
+//         ee.on('error', function (err) {
+//             console.error("Error when creating Inky.dmg:", err);
+//             reject(err);
+//         });
+//     });
+// }
 async function makeDMG() {
-    return new Promise((resolve, reject) => {
-        const ee = appdmg({ 
-            source: path.normalize("../resources/appdmg.json"), 
-            target: path.normalize("../ReleaseUpload/Inky.dmg")
-        });
-        
-        ee.on('progress', function (info) {
-            if( info.type == "step-begin" ) {
-                console.log(`[${info.current}/${info.total}]: ${info.title}`)
-            }
-        });
-        
-        ee.on('finish', function () {
-            console.log("Successfully created Inky.dmg");
-            resolve();
-        });
-        
-        ee.on('error', function (err) {
-            console.error("Error when creating Inky.dmg:", err);
-            reject(err);
-        });
+    const appPath = path.resolve(__dirname, 'release/Inky-darwin-x64/Inky.app');
+    const outPath = path.resolve(__dirname, '../ReleaseUpload');
+    const dmgName = 'Inky';
+
+    // 如果 .app 不存在，提前报错
+    if (!fs.existsSync(appPath)) {
+        throw new Error(`App not found at ${appPath}. Did you run the packager step?`);
+    }
+
+    console.log('Creating DMG...');
+    await appdmg({
+        appPath: appPath,
+        name: dmgName,
+        out: outPath,
+        icon: path.resolve(__dirname, 'resources/Inky.icns') // 如果有图标文件
     });
+    console.log(`DMG created at ${path.join(outPath, `${dmgName}.dmg`)}`);
 }
+
 
 
 async function createZip(sourceDir, targetZipPath) {
