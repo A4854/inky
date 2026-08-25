@@ -1,8 +1,10 @@
-define("ace/theme/merbivore",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = true;
-exports.cssClass = "ace-merbivore";
-exports.cssText = ".ace-merbivore .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/merbivore", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = true;
+export const cssClass = "ace-merbivore";
+export const cssText = ".ace-merbivore .ace_gutter {\
 background: #202020;\
 color: #E6E1DC\
 }\
@@ -89,7 +91,3 @@ color: #FFFF89\
 .ace-merbivore .ace_indent-guide {\
 background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAEklEQVQImWMQFxf3ZXB1df0PAAdsAmERTkEHAAAAAElFTkSuQmCC) right repeat-y\
 }";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-});

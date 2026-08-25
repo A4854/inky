@@ -1,7 +1,5 @@
-define("ace/snippets/logiql",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText =undefined;
-exports.scope = "logiql";
-
+define("ace/snippets/logiql", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
 });
+export const scope = "logiql";
+export { undefined as snippetText };

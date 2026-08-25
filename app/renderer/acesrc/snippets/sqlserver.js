@@ -1,7 +1,7 @@
-define("ace/snippets/sqlserver",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "# ISNULL\n\
+define("ace/snippets/sqlserver", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "# ISNULL\n\
 snippet isnull\n\
 	ISNULL(${1:check_expression}, ${2:replacement_value})\n\
 # FORMAT\n\
@@ -71,6 +71,4 @@ snippet createfn\n\
 		\n\
 	END\n\
 	GO";
-exports.scope = "sqlserver";
-
-});
+export const scope = "sqlserver";

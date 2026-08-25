@@ -1,7 +1,7 @@
-define("ace/snippets/actionscript",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "snippet main\n\
+define("ace/snippets/actionscript", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "snippet main\n\
 	package {\n\
 		import flash.display.*;\n\
 		import flash.Events.*;\n\
@@ -159,6 +159,4 @@ snippet FlxSprite\n\
 	}\n\
 \n\
 ";
-exports.scope = "actionscript";
-
-});
+export const scope = "actionscript";

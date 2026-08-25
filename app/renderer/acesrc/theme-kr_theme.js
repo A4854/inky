@@ -1,8 +1,10 @@
-define("ace/theme/kr_theme",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = true;
-exports.cssClass = "ace-kr-theme";
-exports.cssText = ".ace-kr-theme .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/kr_theme", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = true;
+export const cssClass = "ace-kr-theme";
+export const cssText = ".ace-kr-theme .ace_gutter {\
 background: #1c1917;\
 color: #FCFFE0\
 }\
@@ -98,7 +100,3 @@ color: #BABD9C\
 .ace-kr-theme .ace_indent-guide {\
 background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAEklEQVQImWNgYGBgYFBXV/8PAAJoAXX4kT2EAAAAAElFTkSuQmCC) right repeat-y\
 }";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-});

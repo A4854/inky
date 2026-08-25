@@ -1,8 +1,10 @@
-define("ace/theme/dawn",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = false;
-exports.cssClass = "ace-dawn";
-exports.cssText = ".ace-dawn .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/dawn", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = false;
+export const cssClass = "ace-dawn";
+export const cssText = ".ace-dawn .ace_gutter {\
 background: #ebebeb;\
 color: #333\
 }\
@@ -102,7 +104,3 @@ color: #234A97\
 .ace-dawn .ace_indent-guide {\
 background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAEklEQVQImWNgYGBgYLh/5+x/AAizA4hxNNsZAAAAAElFTkSuQmCC) right repeat-y\
 }";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-});

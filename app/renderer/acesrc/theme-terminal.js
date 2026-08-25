@@ -1,8 +1,10 @@
-define("ace/theme/terminal",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = true;
-exports.cssClass = "ace-terminal-theme";
-exports.cssText = ".ace-terminal-theme .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/terminal", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = true;
+export const cssClass = "ace-terminal-theme";
+export const cssText = ".ace-terminal-theme .ace_gutter {\
 background: #1a0005;\
 color: steelblue\
 }\
@@ -108,7 +110,3 @@ color: orangered\
 background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAEklEQVQImWNgYGBgYLBWV/8PAAK4AYnhiq+xAAAAAElFTkSuQmCC) right repeat-y;\
 }\
 ";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-});

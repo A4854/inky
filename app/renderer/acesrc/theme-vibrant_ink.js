@@ -1,8 +1,10 @@
-define("ace/theme/vibrant_ink",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = true;
-exports.cssClass = "ace-vibrant-ink";
-exports.cssText = ".ace-vibrant-ink .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/vibrant_ink", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = true;
+export const cssClass = "ace-vibrant-ink";
+export const cssText = ".ace-vibrant-ink .ace_gutter {\
 background: #1a1a1a;\
 color: #BEBEBE\
 }\
@@ -88,7 +90,3 @@ color: #99CC99\
 .ace-vibrant-ink .ace_indent-guide {\
 background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAEklEQVQImWNgYGBgYNDTc/oPAALPAZ7hxlbYAAAAAElFTkSuQmCC) right repeat-y\
 }";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-});

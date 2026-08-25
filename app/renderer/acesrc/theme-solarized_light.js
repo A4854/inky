@@ -1,8 +1,10 @@
-define("ace/theme/solarized_light",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = false;
-exports.cssClass = "ace-solarized-light";
-exports.cssText = ".ace-solarized-light .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/solarized_light", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = false;
+export const cssClass = "ace-solarized-light";
+export const cssText = ".ace-solarized-light .ace_gutter {\
 background: #fbf1d3;\
 color: #333\
 }\
@@ -85,7 +87,3 @@ color: #93A1A1\
 .ace-solarized-light .ace_indent-guide {\
 background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAEklEQVQImWNgYGBgYHjy8NJ/AAjgA5fzQUmBAAAAAElFTkSuQmCC) right repeat-y\
 }";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-});

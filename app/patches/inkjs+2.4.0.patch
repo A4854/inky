@@ -1,0 +1,14 @@
+diff --git a/node_modules/inkjs/package.json b/node_modules/inkjs/package.json
+index 819fcdb..3567828 100644
+--- a/node_modules/inkjs/package.json
++++ b/node_modules/inkjs/package.json
+@@ -38,7 +38,8 @@
+     "./compiler/*": {
+       "types": "./compiler/*.d.ts",
+       "default": "./compiler/*.js"
+-    }
++    },
++    "./package.json": "./package.json"
+   },
+   "scripts": {
+     "test": "npm run build && npm run test:typescript && npm run test:javascript",

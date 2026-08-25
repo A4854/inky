@@ -1,6 +1,7 @@
-define("ace/snippets/vala",["require","exports","module"], function(require, exports, module) {
-"use strict";
-exports.snippets = [
+define("ace/snippets/vala", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippets = [
     {
         "content": "case ${1:condition}:\n\t$0\n\tbreak;\n",
         "name": "case",
@@ -188,6 +189,4 @@ exports.snippets = [
         "tabTrigger": "while"
     }
 ];
-exports.scope = "";
-
-});
+export const scope = "";

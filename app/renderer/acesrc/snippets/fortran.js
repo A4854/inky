@@ -1,7 +1,5 @@
-define("ace/snippets/fortran",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText =undefined;
-exports.scope = "fortran";
-
+define("ace/snippets/fortran", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
 });
+export const scope = "fortran";
+export { undefined as snippetText };

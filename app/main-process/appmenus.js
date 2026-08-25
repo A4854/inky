@@ -1,29 +1,25 @@
-const electron = require('electron');
-const { template } = require('lodash');
-const app = electron.app
+import electron from "electron";
+import lodash from "lodash";
+import { ProjectWindow as ProjectWindow$0 } from "./projectWindow.js";
+import { snippets } from "./inkSnippets.js";
+import i18n from "./i18n/i18n.js";
+const { template } = lodash;
+const app = electron.app;
 const ipc = electron.ipcMain;
 const dialog = electron.dialog;
-const _ = require("lodash");
+const _ = lodash;
 const Menu = electron.Menu;
-const ProjectWindow = require("./projectWindow.js").ProjectWindow;
-const inkSnippets = require("./inkSnippets.js").snippets;
-const i18n = require('./i18n/i18n.js');
-
+const ProjectWindow = { ProjectWindow: ProjectWindow$0 }.ProjectWindow;
+const inkSnippets = { snippets }.snippets;
 let recentFiles = [];
 let customInkSnippets = [];
 let theme = null;
 let zoom = null;
 let animationEnabled = null;
 let autoCompleteDisabled = null; // default on
-
-
-let callbacks = {
-};
-
+let callbacks = {};
 function refresh() {
-    
     let themes = [];
-
     // Create the themes menu, with the correct current theme ticked
     for (const t of ['light', 'dark', 'contrast', 'focus']) {
         themes.push({
@@ -39,7 +35,6 @@ function refresh() {
             }
         });
     }
-
     // Create the zoom menu, with the correct current zoom ticked
     let zoom_percents = [];
     for (const zoom_percent of ['50%', '75%', '100%', '125%', '150%', '175%', '200%', '250%', '300%']) {
@@ -53,120 +48,102 @@ function refresh() {
             }
         });
     }
-
     // Create menus for ink snippets (built in snippets)
     let inkMenu = {
         label: i18n._('&Ink'),
         submenu: [],
         id: "ink"
     };
-    for(var category of inkSnippets) {
-
+    for (var category of inkSnippets) {
         // Category separator?
-        if( category.separator ) {
+        if (category.separator) {
             inkMenu.submenu.push({
                 type: 'separator'
             });
             continue;
         }
-        
         // Main categories
         var items = category.snippets.map(snippet => {
-            if( snippet.separator ) {
+            if (snippet.separator) {
                 return {
                     type: 'separator'
                 };
-            } else {
+            }
+            else {
                 return {
                     label: i18n._(snippet.name),
                     click: (item, focussedWindow) => callbacks.insertSnippet(focussedWindow, snippet.ink)
-                }
+                };
             }
-            
         });
-        
         inkMenu.submenu.push({
             label: i18n._(category.categoryName),
             submenu: items
         });
-
         // Custom snippets are added later during a callback after settings has been loaded  
     }
-    
     // Remember how many built in menu items we have so we can
+    
     // remove any custom ones when refreshing them.
+    let inkMenuOriginalCount = 0;
     inkMenuOriginalCount = inkMenu.submenu.length;
-
     // Recursively convert our settings format into the Electron template menu format.
     // Very similar, but we rename things a bit and turn "ink" into a callback.
-    if( Array.isArray(customInkSnippets) && customInkSnippets.length > 0 ) {
-
+    if (Array.isArray(customInkSnippets) && customInkSnippets.length > 0) {
         // Add separator between built-in and custom snippets
-        inkMenu.submenu.push({type: "separator"});
-
+        inkMenu.submenu.push({ type: "separator" });
         function createSnippetMenuItems(menuItemsArray, parentMenuItem) {
-
-            if( !Array.isArray(menuItemsArray) ) return;
-
+            if (!Array.isArray(menuItemsArray))
+                return;
             // Create new custom menus
-            for(let menuItem of menuItemsArray) {
-
+            for (let menuItem of menuItemsArray) {
                 let templateMenuItem = {};
                 let valid = false;
-
-                if( menuItem.separator ) {
+                if (menuItem.separator) {
                     templateMenuItem.type = "separator";
                     valid = true;
                 }
-
-                else if( menuItem.name ) {
+                else if (menuItem.name) {
                     templateMenuItem.label = menuItem.name;
-
-                    if( menuItem.ink ) {
-                        templateMenuItem.click = (item, focussedWindow) => callbacks.insertSnippet(focussedWindow, menuItem.ink)
+                    if (menuItem.ink) {
+                        templateMenuItem.click = (item, focussedWindow) => callbacks.insertSnippet(focussedWindow, menuItem.ink);
                         valid = true;
                         if (menuItem.accelerator)
                             templateMenuItem.accelerator = menuItem.accelerator;
                         else if (menuItem.shortcut)
                             templateMenuItem.accelerator = menuItem.shortcut;
                     }
-
-                    else if( menuItem.submenu && Array.isArray(menuItem.submenu) ) {
+                    else if (menuItem.submenu && Array.isArray(menuItem.submenu)) {
                         valid = true;
                         templateMenuItem.submenu = [];
                         createSnippetMenuItems(menuItem.submenu, templateMenuItem);
                     }
                 }
-                
-                if( valid )
+                if (valid)
                     parentMenuItem.submenu.push(templateMenuItem);
             }
-
         }
-
         createSnippetMenuItems(customInkSnippets, inkMenu);
     }
-
     let recentFilesSubmenu = recentFiles.map((path) => ({
         label: path,
         click: () => ProjectWindow.open(path)
     }));
     let hasRecentFiles = recentFiles.length > 0;
-    if( !hasRecentFiles ) {
+    if (!hasRecentFiles) {
         recentFilesSubmenu.push({
             label: i18n._('None'),
             enabled: false
         });
     }
-    if( hasRecentFiles ) {
-        recentFilesSubmenu.push({"type": "separator"});
+    if (hasRecentFiles) {
+        recentFilesSubmenu.push({ "type": "separator" });
         recentFilesSubmenu.push({
             label: i18n._('Clear'),
             enabled: hasRecentFiles,
             click: callbacks.clearRecent
         });
     }
-
     // Finally, put everything together into the full menu template
     let menuTemplate = [
         {
@@ -321,7 +298,6 @@ function refresh() {
                     checked: animationEnabled,
                     click: callbacks.toggleAnimation
                 }
-
             ]
         },
         {
@@ -348,16 +324,14 @@ function refresh() {
                     click: callbacks.toggleTags
                 },
                 {
-                        label: i18n._('Word count and more'),
-                        accelerator: 'CmdOrCtrl+Shift+C',
-                        enabled: callbacks.isFocusedWindow,
-                        click: callbacks.stats
+                    label: i18n._('Word count and more'),
+                    accelerator: 'CmdOrCtrl+Shift+C',
+                    enabled: callbacks.isFocusedWindow,
+                    click: callbacks.stats
                 }
             ]
         },
-        
         inkMenu,
-        
         {
             label: i18n._('&Window'),
             role: 'window',
@@ -379,7 +353,8 @@ function refresh() {
                             label: i18n._('Reload web view'),
                             accelerator: 'CmdOrCtrl+R',
                             click(item, focusedWindow) {
-                                if (!focusedWindow) return;
+                                if (!focusedWindow)
+                                    return;
                                 dialog.showMessageBox(focusedWindow, {
                                     type: 'question',
                                     buttons: [i18n._('Yes'), i18n._('Cancel')],
@@ -387,11 +362,10 @@ function refresh() {
                                     message: i18n._('Are you sure you want to reload the current window? Any unsaved changes will be lost.')
                                 }).then(result => {
                                     let clickedOkay = result.response == 0;
-                                    if( clickedOkay ) {
+                                    if (clickedOkay) {
                                         focusedWindow.reload();
                                     }
-                                })
-
+                                });
                             }
                         },
                         {
@@ -418,7 +392,6 @@ function refresh() {
             ]
         },
     ];
-
     // Customise menus for the specific platform
     const name = app.getName();
     const aboutWindowLabel = i18n._('About ') + name;
@@ -467,42 +440,31 @@ function refresh() {
                 },
             ]
         });
-
         var windowMenu = _.find(menuTemplate, menu => menu.role == "window");
-        windowMenu.submenu.push(
-            {
-                type: 'separator'
-            },
-            {
-                label: i18n._('Bring All to Front'),
-                role: 'front'
-            }
-        );
+        windowMenu.submenu.push({
+            type: 'separator'
+        }, {
+            label: i18n._('Bring All to Front'),
+            role: 'front'
+        });
     }
-    else
-    {
+    else {
         // Windows specific menu items
-        menuTemplate.find(x => x.role === 'help').submenu.push(
-            {
-                label: aboutWindowLabel,
-                click: callbacks.showAbout
-            }
-        );
+        menuTemplate.find(x => x.role === 'help').submenu.push({
+            label: aboutWindowLabel,
+            click: callbacks.showAbout
+        });
     }
-    
-
     const menu = Menu.buildFromTemplate(menuTemplate);
     Menu.setApplicationMenu(menu);
 }
-
-exports.AppMenus = {
-
-    setCallbacks : (c) => {callbacks = c},
-    setRecentFiles : (files) => {recentFiles = files},
-    setTheme : (t) => theme = t,
-    setZoom : (z) => zoom = z,
-    setAnimationEnabled : (e) => animationEnabled = e,
-    setAutoCompleteDisabled : (e) => autoCompleteDisabled = e,
-    setCustomSnippetMenus : (snippets) => {customInkSnippets = snippets},
-    refresh : refresh
-}
+export const AppMenus = {
+    setCallbacks: (c) => { callbacks = c; },
+    setRecentFiles: (files) => { recentFiles = files; },
+    setTheme: (t) => theme = t,
+    setZoom: (z) => zoom = z,
+    setAnimationEnabled: (e) => animationEnabled = e,
+    setAutoCompleteDisabled: (e) => autoCompleteDisabled = e,
+    setCustomSnippetMenus: (snippets) => { customInkSnippets = snippets; },
+    refresh: refresh
+};

@@ -1,7 +1,7 @@
-define("ace/snippets/markdown",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "# Markdown\n\
+define("ace/snippets/markdown", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "# Markdown\n\
 \n\
 # Includes octopress (http://octopress.org/) snippets\n\
 \n\
@@ -90,6 +90,4 @@ snippet pullquote\n\
 	${1:text} {\" ${2:quote} \"} ${3:text}\n\
 	{% endpullquote %}\n\
 ";
-exports.scope = "markdown";
-
-});
+export const scope = "markdown";

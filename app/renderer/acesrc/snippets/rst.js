@@ -1,7 +1,7 @@
-define("ace/snippets/rst",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "# rst\n\
+define("ace/snippets/rst", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "# rst\n\
 \n\
 snippet :\n\
 	:${1:field name}: ${2:field body}\n\
@@ -24,6 +24,4 @@ snippet cont:\n\
 	.. contents::\n\
 	\n\
 ";
-exports.scope = "rst";
-
-});
+export const scope = "rst";

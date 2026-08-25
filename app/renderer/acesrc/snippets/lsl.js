@@ -1,7 +1,7 @@
-define("ace/snippets/lsl",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "snippet @\n\
+define("ace/snippets/lsl", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "snippet @\n\
 	@${1:label};\n\
 snippet CAMERA_ACTIVE\n\
 	CAMERA_ACTIVE, ${1:integer isActive}, $0\n\
@@ -1234,6 +1234,4 @@ snippet while\n\
 		$0\n\
 	}\n\
 ";
-exports.scope = "lsl";
-
-});
+export const scope = "lsl";

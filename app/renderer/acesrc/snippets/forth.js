@@ -1,7 +1,5 @@
-define("ace/snippets/forth",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText =undefined;
-exports.scope = "forth";
-
+define("ace/snippets/forth", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
 });
+export const scope = "forth";
+export { undefined as snippetText };

@@ -1,7 +1,7 @@
-define("ace/snippets/diff",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "# DEP-3 (http://dep.debian.net/deps/dep3/) style patch header\n\
+define("ace/snippets/diff", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "# DEP-3 (http://dep.debian.net/deps/dep3/) style patch header\n\
 snippet header DEP-3 style header\n\
 	Description: ${1}\n\
 	Origin: ${2:vendor|upstream|other}, ${3:url of the original patch}\n\
@@ -13,6 +13,4 @@ snippet header DEP-3 style header\n\
 	Applied-Upstream: ${9:upstream version|url|commit}\n\
 \n\
 ";
-exports.scope = "diff";
-
-});
+export const scope = "diff";

@@ -1,5 +1,4 @@
-const i18n = require('./i18n.js');
-
+import i18n from "./i18n.js";
 window.addEventListener('DOMContentLoaded', () => {
     // auto-translate everything tagged with the i18n class
     const mustBeTranslated = ['innerText', 'title', 'placeholder'];
@@ -11,5 +10,4 @@ window.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
-
 window.platform = process.platform;

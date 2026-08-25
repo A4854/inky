@@ -1,7 +1,7 @@
-define("ace/snippets/lua",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "snippet #!\n\
+define("ace/snippets/lua", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "snippet #!\n\
 	#!/usr/bin/env lua\n\
 	$1\n\
 snippet local\n\
@@ -23,6 +23,4 @@ snippet fori\n\
 	   ${4:-- body}\n\
 	end\n\
 ";
-exports.scope = "lua";
-
-});
+export const scope = "lua";

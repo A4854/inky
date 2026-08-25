@@ -1,32 +1,33 @@
-const electron = require("electron");
+import electron from "electron";
+import path from "path";
+import "./util.js";
+import "./split.js";
+import "./contextmenu.js";
+import { EditorView as EditorView$0 } from "./editorView.js";
+import { PlayerView as PlayerView$0 } from "./playerView.js";
+import { ToolbarView as ToolbarView$0 } from "./toolbarView.js";
+import { NavView as NavView$0 } from "./navView.js";
+import { ExpressionWatchView as ExpressionWatchView$0 } from "./expressionWatchView.js";
+import { LiveCompiler as LiveCompiler$0 } from "./liveCompiler.js";
+import { InkProject as InkProject$0 } from "./inkProject.js";
+import { NavHistory as NavHistory$0 } from "./navHistory.js";
+import { GotoAnything as GotoAnything$0 } from "./goto.js";
+import i18n from "./i18n.js";
+import { readFileSync } from "fs";
 const ipc = electron.ipcRenderer;
-
-const path = require("path");
-const $ = window.jQuery = require('./jquery-2.2.3.min.js');
-
+// const $ = window.$;
+const $ = window.$;
 // Debug
 const loadTestInk = false;
-//remote.getCurrentWindow().webContents.openDevTools();
-
-// Helpers in global objects and namespace
-
-require("./util.js");
-require("./split.js");
-
-// Set up context menu
-require("./contextmenu.js");
-
-const EditorView = require("./editorView.js").EditorView;
-const PlayerView = require("./playerView.js").PlayerView;
-const ToolbarView = require("./toolbarView.js").ToolbarView;
-const NavView = require("./navView.js").NavView;
-const ExpressionWatchView = require("./expressionWatchView").ExpressionWatchView;
-const LiveCompiler = require("./liveCompiler.js").LiveCompiler;
-const InkProject = require("./inkProject.js").InkProject;
-const NavHistory = require("./navHistory.js").NavHistory;
-const GotoAnything = require("./goto.js").GotoAnything;
-const i18n = require("./i18n.js");
-
+const EditorView = { EditorView: EditorView$0 }.EditorView;
+const PlayerView = { PlayerView: PlayerView$0 }.PlayerView;
+const ToolbarView = { ToolbarView: ToolbarView$0 }.ToolbarView;
+const NavView = { NavView: NavView$0 }.NavView;
+const ExpressionWatchView = { ExpressionWatchView: ExpressionWatchView$0 }.ExpressionWatchView;
+const LiveCompiler = { LiveCompiler: LiveCompiler$0 }.LiveCompiler;
+const InkProject = { InkProject: InkProject$0 }.InkProject;
+const NavHistory = { NavHistory: NavHistory$0 }.NavHistory;
+const GotoAnything = { GotoAnything: GotoAnything$0 }.GotoAnything;
 InkProject.setEvents({
     "newProject": (project) => {
         EditorView.focus();
@@ -54,38 +55,33 @@ InkProject.setEvents({
         NavHistory.addStep();
     }
 });
-
 // Wait for DOM to be ready before kicking most stuff off
 // (some of the views get confused otherwise)
 $(document).ready(() => {
-    if( InkProject.currentProject == null ) {
+    if (InkProject.currentProject == null) {
         InkProject.startNew();
         // Debug
-        if( loadTestInk ) {
-            var testInk = require("fs").readFileSync(path.join(__dirname, "test.ink"), "utf8");
+        if (loadTestInk) {
+            const testInk = readFileSync(new URL('test.ink', import.meta.url), 'utf8');
+
             InkProject.currentProject.mainInk.setValue(testInk);
         }
         NavView.setKnots(InkProject.currentProject.mainInk);
     }
 });
-
 function gotoIssue(issue) {
     InkProject.currentProject.showInkFile(issue.filename);
     EditorView.gotoLine(issue.lineNumber);
     NavHistory.addStep();
 }
-
 NavHistory.setEvents({
     goto: (location) => {
         InkProject.currentProject.showInkFile(location.filePath);
-        EditorView.gotoLine(location.position.row+1);
+        EditorView.gotoLine(location.position.row + 1);
     }
-})
-
-
+});
 LiveCompiler.setEvents({
     resetting: (sessionId) => {
-        
     },
     compileComplete: (sessionId) => {
         PlayerView.prepareForNewPlaythrough(sessionId);
@@ -100,40 +96,36 @@ LiveCompiler.setEvents({
         PlayerView.addTags(tags);
     },
     choiceAdded: (choice, isLatestTurn) => {
-        if( isLatestTurn ) {
+        if (isLatestTurn) {
             PlayerView.addChoice(choice, () => {
-                LiveCompiler.choose(choice)
+                LiveCompiler.choose(choice);
             });
         }
     },
     errorsAdded: (errors) => {
-        for(var i=0; i<errors.length; i++) {
+        for (var i = 0; i < errors.length; i++) {
             var error = errors[i];
-            if( error.filename == InkProject.currentProject.activeInkFile.relativePath() )
+            if (error.filename == InkProject.currentProject.activeInkFile.relativePath())
                 EditorView.addError(error);
-
-            if( error.type == "RUNTIME ERROR" || error.type == "RUNTIME WARNING" )
+            if (error.type == "RUNTIME ERROR" || error.type == "RUNTIME WARNING")
                 PlayerView.addLineError(error, () => gotoIssue(error));
         }
-
         ToolbarView.updateIssueSummary(errors);
     },
     playerPrompt: (replaying, doneCallback) => {
-
         var expressionIdx = 0;
         var tryEvaluateNextExpression = () => {
-
             // Finished evaluating expressions? End of this turn.
-            if( expressionIdx >= ExpressionWatchView.numberOfExpressions() ) {
-                if( replaying ) {
+            if (expressionIdx >= ExpressionWatchView.numberOfExpressions()) {
+                if (replaying) {
                     PlayerView.addHorizontalDivider();
-                } else {
+                }
+                else {
                     PlayerView.contentReady();
                 }
                 doneCallback();
                 return;
             }
-
             // Try to evaluate this expression
             var exprText = ExpressionWatchView.getExpression(expressionIdx);
             LiveCompiler.evaluateExpression(exprText, (result, error) => {
@@ -142,7 +134,6 @@ LiveCompiler.setEvents({
                 tryEvaluateNextExpression();
             });
         };
-
         tryEvaluateNextExpression();
     },
     replayComplete: (sessionId) => {
@@ -155,18 +146,17 @@ LiveCompiler.setEvents({
         // No need to do anything - errors themselves being displayed are enough
     },
     unexpectedError: (error) => {
-        if( error.indexOf("Unhandled Exception") != -1 ) {
+        if (error.indexOf("Unhandled Exception") != -1) {
             PlayerView.addTerminatingMessage(i18n._("Sorry, the ink compiler crashed ☹"), "error");
             PlayerView.addTerminatingMessage(i18n._("Here is some diagnostic information:"), "error");
-
             // Make it a bit less verbose and concentrate on the useful stuff
             // [0x000ea] in /Users/blah/blah/blah/blah/ink/ParsedHierarchy/FlowBase.cs:377
             // After replacement:
             // in FlowBase.cs line 377
             error = error.replace(/\[\w+\] in (?:[\w/]+?)(\w+\.cs):(\d+)/g, "in $1 line $2");
-
             PlayerView.addLongMessage(error, "diagnostic");
-        } else {
+        }
+        else {
             PlayerView.addTerminatingMessage(i18n._("Ink compiler had an unexpected error ☹"), "error");
             PlayerView.addLongMessage(error, "error");
         }
@@ -175,33 +165,25 @@ LiveCompiler.setEvents({
         ToolbarView.setBusySpinnerVisible(busy);
     }
 });
-
 ipc.on("project-stats", (event, visible) => {
     LiveCompiler.getStats((statsObj) => {
-        
         let messageLines = [];
         messageLines.push(i18n._("Project statistics:"));
         messageLines.push("");
-        
         messageLines.push(`${i18n._("Words")}: ${statsObj["words"]}`);
         messageLines.push("");
-
         messageLines.push(`${i18n._("Knots")}: ${statsObj["knots"]}`);
         messageLines.push(`${i18n._("Stitches")}: ${statsObj["stitches"]}`);
         messageLines.push(`${i18n._("Functions")}: ${statsObj["functions"]}`);
         messageLines.push("");
-
         messageLines.push(`${i18n._("Choices")}: ${statsObj["choices"]}`);
         messageLines.push(`${i18n._("Gathers")}: ${statsObj["gathers"]}`);
         messageLines.push(`${i18n._("Diverts")}: ${statsObj["diverts"]}`);
         messageLines.push("");
-
         messageLines.push(i18n._("Notes: Words should be accurate. Knots include functions. Gathers and diverts may include some implicitly added ones by the compiler, for example in weave. Diverts include END and DONE."));
-
         alert(messageLines.join("\n"));
     });
 });
-
 ipc.on("keyboard-shortcuts", (event, visible) => {
     let messageLines = [];
     messageLines.push(i18n._("Useful Keyboard Shortcuts"));
@@ -222,8 +204,6 @@ ipc.on("keyboard-shortcuts", (event, visible) => {
     messageLines.push("");
     alert(messageLines.join("\n"));
 });
-
-
 EditorView.setEvents({
     "change": () => {
         LiveCompiler.setEdited();
@@ -231,9 +211,9 @@ EditorView.setEvents({
     },
     "jumpToSymbol": (symbolName, contextPos) => {
         var foundSymbol = InkProject.currentProject.findSymbol(symbolName, contextPos);
-        if( foundSymbol ) {
+        if (foundSymbol) {
             InkProject.currentProject.showInkFile(foundSymbol.inkFile);
-            EditorView.gotoLine(foundSymbol.row+1, foundSymbol.column);
+            EditorView.gotoLine(foundSymbol.row + 1, foundSymbol.column);
             NavHistory.addStep();
         }
     },
@@ -242,31 +222,28 @@ EditorView.setEvents({
         NavHistory.addStep();
     },
     "navigate": () => NavHistory.addStep(),
-    "changedLine": (pos) =>{
-        if (InkProject.currentProject && InkProject.currentProject.activeInkFile){
+    "changedLine": (pos) => {
+        if (InkProject.currentProject && InkProject.currentProject.activeInkFile) {
             NavView.updateCurrentKnot(InkProject.currentProject.activeInkFile, pos);
+        }
     }
-}
 });
-
 PlayerView.setEvents({
     "jumpToSource": (outputTextOffset) => {
         LiveCompiler.getLocationInSource(outputTextOffset, (result) => {
-            if( result && result.filename && result.lineNumber ) {
+            if (result && result.filename && result.lineNumber) {
                 InkProject.currentProject.showInkFile(result.filename);
                 EditorView.gotoLine(result.lineNumber);
             }
         });
     }
 });
-
 ExpressionWatchView.setEvents({
     "change": () => {
         LiveCompiler.setEdited();
-        $("#player .scrollContainer").css("top", ExpressionWatchView.totalHeight()+"px");
+        $("#player .scrollContainer").css("top", ExpressionWatchView.totalHeight() + "px");
     }
 });
-
 ToolbarView.setEvents({
     toggleSidebar: (id, buttonId) => { NavView.toggle(id, buttonId); },
     navigateBack: () => NavHistory.back(),
@@ -276,14 +253,13 @@ ToolbarView.setEvents({
         PlayerView.previewStepBack();
         LiveCompiler.stepBack();
     },
-    rewind:   () => { LiveCompiler.rewind(); },
+    rewind: () => { LiveCompiler.rewind(); },
     didSetTitle: (title) => {
-        if( process.platform == "win32" ) {
+        if (process.platform == "win32") {
             ipc.send("set-native-window-title", title);
         }
     }
 });
-
 NavView.setEvents({
     clickFileId: (fileId) => {
         var inkFile = InkProject.currentProject.inkFileWithId(fileId);
@@ -291,14 +267,13 @@ NavView.setEvents({
         NavHistory.addStep();
     },
     addInclude: (filename, addToMainInk) => {
-
         // Force filename to have .ink on the end if it hasn't been done manually by user
         // (Is there ever a scenario where this isn't wanted?)
         // Note that if they write my_file.txt then it will turn into my_file.txt.ink
-        if( path.extname(filename) != ".ink" ) filename += ".ink";
-
+        if (path.extname(filename) != ".ink")
+            filename += ".ink";
         var newInkFile = InkProject.currentProject.addNewInclude(filename, addToMainInk);
-        if( newInkFile ) {
+        if (newInkFile) {
             InkProject.currentProject.showInkFile(newInkFile);
             NavHistory.addStep();
             return true;
@@ -306,94 +281,77 @@ NavView.setEvents({
         return false;
     },
     jumpToRow: (row) => {
-        EditorView.gotoLine(row+1);
+        EditorView.gotoLine(row + 1);
     }
 });
-
 GotoAnything.setEvents({
     gotoFile: (file, row) => {
         InkProject.currentProject.showInkFile(file);
-        if( typeof row !== 'undefined' )
-            EditorView.gotoLine(row+1);
+        if (typeof row !== 'undefined')
+            EditorView.gotoLine(row + 1);
         NavHistory.addStep();
     },
     lookupRuntimePath: (path, resultHandler) => {
         LiveCompiler.getRuntimePathInSource(path, resultHandler);
     }
 });
-
 ipc.on("set-tags-visible", (event, visible) => {
-    if( visible )
+    if (visible)
         $("#main").removeClass("hideTags");
     else
         $("#main").addClass("hideTags");
 });
-
 ipc.on("set-animation-enabled", (event, animationEnabled) => {
-    PlayerView.setAnimationEnabled(animationEnabled)
+    PlayerView.setAnimationEnabled(animationEnabled);
 });
 ipc.on("set-autocomplete-disabled", (event, autoCompleteDisabled) => {
-    EditorView.setAutoCompleteDisabled(autoCompleteDisabled)
+    EditorView.setAutoCompleteDisabled(autoCompleteDisabled);
 });
-
-
-
 function updateTheme(event, newTheme) {
+
     let themes = ["dark", "contrast", "focus"];
     themes = themes.filter(e => e !== newTheme);
-    if (newTheme && newTheme.toLowerCase() !== 'main')
-    {
-        $(".window").addClass(newTheme);
+    if (newTheme && newTheme.toLowerCase() !== 'main') {
+        window.$(".window").addClass(newTheme);
     }
     for (const theme of themes) {
-        $(".window").removeClass(theme);
+        window.$(".window").removeClass(theme);
     }
-	LiveCompiler.setEdited();
+    LiveCompiler.setEdited();
 }
-
 updateTheme(null, window.localStorage.getItem("theme"));
 ipc.on("change-theme", (event, newTheme) => {
-		updateTheme(event, newTheme);
+    updateTheme(event, newTheme);
     window.localStorage.setItem("theme", newTheme);
 });
-
-
-
 ipc.on("zoom", (event, amount) => {
-
     // Search manually for element by ID
     // (jQuery wrapping mutates attributes!)
     let editorEl = document.getElementById("editor");
     let playerEl = document.getElementById("player");
-
     let currentSize = editorEl.style.fontSize;
-    
-    if(amount > 2) {
+    if (amount > 2) {
         editorEl.style.fontSize = 12 * amount / 100 + "px";
         playerEl.style.fontSize = 14 * amount / 100 + "px";
-    } else {
-
-        if(currentSize == "") {
-
-            if(amount > 0) {
+    }
+    else {
+        if (currentSize == "") {
+            if (amount > 0) {
                 currentSize = "14";
-            } else {
+            }
+            else {
                 currentSize = "10";
             }
-
-        } else {
-
+        }
+        else {
             currentSize = currentSize.substring(0, currentSize.length - 2);
             currentSize = parseInt(currentSize);
             currentSize += amount;
         }
-        
         editorEl.style.fontSize = currentSize + "px";
         playerEl.style.fontSize = currentSize + "px";
     }
-
 });
-
 ipc.on("insertSnippet", (event, snippetContent) => {
     EditorView.insert(snippetContent);
 });

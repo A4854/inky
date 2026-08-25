@@ -1,8 +1,10 @@
-define("ace/theme/chaos",["require","exports","module","ace/lib/dom"], function(require, exports, module) {
-
-exports.isDark = true;
-exports.cssClass = "ace-chaos";
-exports.cssText = ".ace-chaos .ace_gutter {\
+import dom from "../lib/dom";
+define("ace/theme/chaos", ["require", "exports", "module", "ace/lib/dom"], function (require, exports, module) {
+    dom.importCssString(exports.cssText, exports.cssClass);
+});
+export const isDark = true;
+export const cssClass = "ace-chaos";
+export const cssText = ".ace-chaos .ace_gutter {\
 background: #141414;\
 color: #595959;\
 border-right: 1px solid #282828;\
@@ -149,8 +151,3 @@ background: #CCC; \
 color: #000;\
 }\
 ";
-
-var dom = require("../lib/dom");
-dom.importCssString(exports.cssText, exports.cssClass);
-
-});

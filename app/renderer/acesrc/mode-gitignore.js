@@ -1,52 +1,44 @@
-define("ace/mode/gitignore_highlight_rules",["require","exports","module","ace/lib/oop","ace/mode/text_highlight_rules"], function(require, exports, module) {
-"use strict";
-
-var oop = require("../lib/oop");
-var TextHighlightRules = require("./text_highlight_rules").TextHighlightRules;
-
-var GitignoreHighlightRules = function() {
-    this.$rules = {
-        "start" : [
-            {
-                token : "comment",
-                regex : /^\s*#.*$/
-            }, {
-                token : "keyword", // negated patterns
-                regex : /^\s*!.*$/
-            }
-        ]
+import oop from "../lib/oop";
+import textHighlightRules from "./text_highlight_rules";
+import text from "./text";
+import gitignoreHighlightRules from "./gitignore_highlight_rules";
+define("ace/mode/gitignore_highlight_rules", ["require", "exports", "module", "ace/lib/oop", "ace/mode/text_highlight_rules"], function (require, exports, module) {
+    "use strict";
+    var TextHighlightRules = textHighlightRules.TextHighlightRules;
+    var GitignoreHighlightRules = function () {
+        this.$rules = {
+            "start": [
+                {
+                    token: "comment",
+                    regex: /^\s*#.*$/
+                }, {
+                    token: "keyword",
+                    regex: /^\s*!.*$/
+                }
+            ]
+        };
+        this.normalizeRules();
     };
-    
-    this.normalizeRules();
-};
-
-GitignoreHighlightRules.metaData = {
-    fileTypes: ['gitignore'],
-    name: 'Gitignore'
-};
-
-oop.inherits(GitignoreHighlightRules, TextHighlightRules);
-
-exports.GitignoreHighlightRules = GitignoreHighlightRules;
+    GitignoreHighlightRules.metaData = {
+        fileTypes: ['gitignore'],
+        name: 'Gitignore'
+    };
+    oop.inherits(GitignoreHighlightRules, TextHighlightRules);
 });
-
-define("ace/mode/gitignore",["require","exports","module","ace/lib/oop","ace/mode/text","ace/mode/gitignore_highlight_rules"], function(require, exports, module) {
-"use strict";
-
-var oop = require("../lib/oop");
-var TextMode = require("./text").Mode;
-var GitignoreHighlightRules = require("./gitignore_highlight_rules").GitignoreHighlightRules;
-
-var Mode = function() {
-    this.HighlightRules = GitignoreHighlightRules;
-    this.$behaviour = this.$defaultBehaviour;
-};
-oop.inherits(Mode, TextMode);
-
-(function() {
-    this.lineCommentStart = "#";
-    this.$id = "ace/mode/gitignore";
-}).call(Mode.prototype);
-
-exports.Mode = Mode;
+define("ace/mode/gitignore", ["require", "exports", "module", "ace/lib/oop", "ace/mode/text", "ace/mode/gitignore_highlight_rules"], function (require, exports, module) {
+    "use strict";
+    var oop = oop;
+    var TextMode = text.Mode;
+    var GitignoreHighlightRules = gitignoreHighlightRules.GitignoreHighlightRules;
+    var Mode = function () {
+        this.HighlightRules = GitignoreHighlightRules;
+        this.$behaviour = this.$defaultBehaviour;
+    };
+    oop.inherits(Mode, TextMode);
+    (function () {
+        this.lineCommentStart = "#";
+        this.$id = "ace/mode/gitignore";
+    }).call(Mode.prototype);
 });
+export { GitignoreHighlightRules };
+export { Mode };

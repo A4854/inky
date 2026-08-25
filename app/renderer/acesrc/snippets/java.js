@@ -1,7 +1,7 @@
-define("ace/snippets/java",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "## Access Modifiers\n\
+define("ace/snippets/java", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "## Access Modifiers\n\
 snippet po\n\
 	protected\n\
 snippet pu\n\
@@ -242,6 +242,4 @@ snippet ru\n\
 snippet unless\n\
 	(unless=${1:param});${2}\n\
 ";
-exports.scope = "java";
-
-});
+export const scope = "java";

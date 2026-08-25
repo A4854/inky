@@ -1,7 +1,7 @@
-define("ace/snippets/io",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippets = [
+define("ace/snippets/io", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippets = [
     {
         "content": "assertEquals(${1:expected}, ${2:expr})",
         "name": "assertEquals",
@@ -64,6 +64,4 @@ exports.snippets = [
         "tabTrigger": "ut"
     }
 ];
-exports.scope = "io";
-
-});
+export const scope = "io";

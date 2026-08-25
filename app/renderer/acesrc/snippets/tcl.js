@@ -1,7 +1,7 @@
-define("ace/snippets/tcl",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "# #!/usr/bin/env tclsh\n\
+define("ace/snippets/tcl", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "# #!/usr/bin/env tclsh\n\
 snippet #!\n\
 	#!/usr/bin/env tclsh\n\
 	\n\
@@ -94,6 +94,4 @@ snippet ns\n\
 snippet nsc\n\
 	namespace current\n\
 ";
-exports.scope = "tcl";
-
-});
+export const scope = "tcl";

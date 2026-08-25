@@ -1,7 +1,7 @@
-define("ace/snippets/gobstones",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText = "# Procedure\n\
+define("ace/snippets/gobstones", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
+});
+export const snippetText = "# Procedure\n\
 snippet proc\n\
 	procedure ${1?:name}(${2:argument}) {\n\
 		${3:// body...}\n\
@@ -36,6 +36,4 @@ snippet if\n\
     ${2:// body...}	\n\
   }\n\
 ";
-exports.scope = "gobstones";
-
-});
+export const scope = "gobstones";

@@ -1,7 +1,5 @@
-define("ace/snippets/tsx",["require","exports","module"], function(require, exports, module) {
-"use strict";
-
-exports.snippetText =undefined;
-exports.scope = "tsx";
-
+define("ace/snippets/tsx", ["require", "exports", "module"], function (require, exports, module) {
+    "use strict";
 });
+export const scope = "tsx";
+export { undefined as snippetText };

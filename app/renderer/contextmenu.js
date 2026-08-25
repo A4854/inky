@@ -1,7 +1,7 @@
-const {ipcRenderer} = require("electron")
-
+import electron from "electron";
+const { ipcRenderer } = electron;
 // renderer
 window.addEventListener('contextmenu', (e) => {
-    e.preventDefault()
-    ipcRenderer.send('show-context-menu')
+    e.preventDefault();
+    ipcRenderer.send('show-context-menu');
 });

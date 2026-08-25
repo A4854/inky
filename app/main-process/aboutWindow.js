@@ -1,11 +1,10 @@
-const electron = require('electron');
+import electron from "electron";
+import path from "path";
+import fs from "fs";
+import inkjsPackage from "inkjs/package.json" with { type: "json" };
+import i18n from "./i18n/i18n.js";
+import { fileURLToPath } from 'url';
 const BrowserWindow = electron.BrowserWindow;
-const path = require("path");
-const fs = require("fs");
-const inkjsPackage = require('inkjs/package.json');
-const i18n = require('./i18n/i18n.js');
-
-
 const electronWindowOptions = {
     width: 340,
     height: 270,
@@ -13,34 +12,27 @@ const electronWindowOptions = {
     show: false,
     autoHideMenuBar: true,
     webPreferences: {
-        preload: path.join(__dirname, '..', 'renderer', 'preload.js'),
+        preload: fileURLToPath(new URL('../renderer/preload.js', import.meta.url)),
         nodeIntegration: true,
         contextIsolation: false
     }
 };
-
 const versionFilePath = "ink/version.txt";
-const inklecateRootPathRelease = path.join(__dirname, "../../app.asar.unpacked/main-process");
-const inklecateRootPathDev = __dirname;
+const inklecateRootPathRelease = new URL('../../app.asar.unpacked/main-process', import.meta.url).pathname;
+const inklecateRootPathDev = new URL('.', import.meta.url).pathname;
 var fullVersionFilePath = path.join(inklecateRootPathRelease, versionFilePath);
-
-try { fs.accessSync(versionFilePath) }
-catch(e) {
+try {
+    fs.accessSync(versionFilePath);
+}
+catch (e) {
     fullVersionFilePath = path.join(inklecateRootPathDev, versionFilePath);
 }
-
-
 var inkVersion = fs.readFileSync(fullVersionFilePath, "utf8");
-
 var aboutWindow = null;
-
-
 function AboutWindow(theme) {
     electronWindowOptions.title = i18n._("About Inky");
-
     var w = new BrowserWindow(electronWindowOptions);
-    w.loadURL("file://" + __dirname + "/../renderer/about/about.html");
-
+    w.loadURL(new URL('../renderer/about/about.html', import.meta.url).href);
     w.webContents.on("did-finish-load", () => {
         w.webContents.send("set-about-data", {
             "inkyVersion": electron.app.getVersion(),
@@ -51,23 +43,20 @@ function AboutWindow(theme) {
         w.setMenu(null);
         w.show();
     });
-
     this.browserWindow = w;
-
     w.on("close", () => {
         aboutWindow = null;
     });
 }
 AboutWindow.showAboutWindow = function (theme) {
-    if( aboutWindow == null ) {
+    if (aboutWindow == null) {
         aboutWindow = new AboutWindow(theme);
         return aboutWindow;
     }
-}
+};
 AboutWindow.changeTheme = function (theme) {
-    if( aboutWindow != null ) {
+    if (aboutWindow != null) {
         aboutWindow.browserWindow.webContents.send("change-theme", theme);
     }
-}
-
-exports.AboutWindow = AboutWindow;
+};
+export { AboutWindow };
