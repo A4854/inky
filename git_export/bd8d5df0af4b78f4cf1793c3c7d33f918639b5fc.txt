@@ -1,0 +1,9 @@
+commit bd8d5df0af4b78f4cf1793c3c7d33f918639b5fc
+Author: Elliot <elliotherriman@gmail.com>
+Date:   Thu Nov 10 18:41:03 2022 +1100
+
+    Convert all ink tags to upper case before trying to find a match
+    
+    I've had a few new ink users get confused by the undocumented requirement for tags to be capitalised in order to work with the web player. This tweak automatically capitalises tags before comparison, so `#clear` will work identically to `#CLEAR`.
+
+M	app/export-for-web-template/main.js

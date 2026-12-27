@@ -1,0 +1,7 @@
+commit 77f7605e5f170354c26b50a601090175f6c0c800
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Mon Sep 15 12:42:17 2025 +0100
+
+    remove line of dead code from new ink snippet
+
+M	app/main-process/ink/longer-ink-snippets/type_of.ink

@@ -1,0 +1,7 @@
+commit 507174a325b556acf5d36e220bd1236471cbda19
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri May 17 10:18:04 2024 +0100
+
+    build-package.js working with multiple platforms
+
+M	app/build-package.js

@@ -1,0 +1,9 @@
+commit 81f92d06e5b6f4e52869ac8785135ce9afedcf32
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 29 17:33:04 2022 +0100
+
+    Improved external deceleration
+    
+    Added name and parameters to external function rule so that name can be used in later section.
+
+M	app/renderer/ace-ink-mode/ace-ink.js

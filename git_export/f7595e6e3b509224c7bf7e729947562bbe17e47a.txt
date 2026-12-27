@@ -1,0 +1,7 @@
+commit f7595e6e3b509224c7bf7e729947562bbe17e47a
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 29 17:36:05 2022 +0100
+
+    Update ace-ink.js
+
+M	app/renderer/ace-ink-mode/ace-ink.js

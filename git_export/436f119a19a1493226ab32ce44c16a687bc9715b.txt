@@ -1,0 +1,9 @@
+commit 436f119a19a1493226ab32ce44c16a687bc9715b
+Merge: acce1b6 242ef4e
+Author: Ju/Smwhr <ju@smwhr.net>
+Date:   Thu Aug 17 15:17:25 2023 +0200
+
+    Merge pull request #1 from smwhr/0.15.1/no-github-workflow
+    
+    0.15.1/no GitHub workflow
+

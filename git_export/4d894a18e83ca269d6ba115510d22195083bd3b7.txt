@@ -1,0 +1,15 @@
+commit 4d894a18e83ca269d6ba115510d22195083bd3b7
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 29 21:31:24 2022 +0100
+
+    Updated Icons
+    
+    Updated icons after review, provided by Blaise from discord.
+
+M	app/renderer/index.html
+M	app/renderer/ink-icons/css/ink.css
+M	app/renderer/ink-icons/fonts/icomoon.eot
+M	app/renderer/ink-icons/fonts/icomoon.svg
+M	app/renderer/ink-icons/fonts/icomoon.ttf
+M	app/renderer/ink-icons/fonts/icomoon.woff
+M	app/renderer/navView.js

@@ -1,0 +1,7 @@
+commit 12dde3783681517a4bcb1c82f690b5b4c85bc30e
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue Oct 18 10:44:53 2022 +0100
+
+    Ignore .DS_Store
+
+M	.gitignore

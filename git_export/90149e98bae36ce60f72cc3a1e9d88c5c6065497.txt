@@ -1,0 +1,13 @@
+commit 90149e98bae36ce60f72cc3a1e9d88c5c6065497
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 16:09:45 2022 +0100
+
+    Add a highlight colour for when a toolbar window is open
+
+M	app/renderer/contrast.css
+M	app/renderer/controller.js
+M	app/renderer/dark.css
+M	app/renderer/focus.css
+M	app/renderer/main.css
+M	app/renderer/navView.js
+M	app/renderer/toolbarView.js

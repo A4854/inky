@@ -1,0 +1,9 @@
+commit 70a549b21cc5a5ff4e6a32353c1207aca4efc6f0
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Mon Jun 10 12:26:30 2024 +0100
+
+    Update WritingWithInk.md
+    
+    Fix typo in example (missing brackets around list var)
+
+M	app/resources/Documentation/WritingWithInk.md

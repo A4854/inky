@@ -1,0 +1,9 @@
+commit 323d15dcef5c135e5fbf7955be0b8dfdcb388774
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 17:52:02 2024 +0200
+
+    Missed an ipc
+
+M	app/package-lock.json
+M	app/package.json
+M	app/renderer/inkProject.js

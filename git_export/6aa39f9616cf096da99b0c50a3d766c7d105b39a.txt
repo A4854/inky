@@ -1,0 +1,10 @@
+commit 6aa39f9616cf096da99b0c50a3d766c7d105b39a
+Merge: 14882e9 81a3363
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 16:02:19 2022 +0100
+
+    Merge pull request #389 from lunarcloud/add_more_shortcuts
+    
+    Add more keyboard shortcuts
+
+MM	app/main-process/appmenus.js

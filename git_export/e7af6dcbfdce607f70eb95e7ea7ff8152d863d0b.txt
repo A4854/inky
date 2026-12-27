@@ -1,0 +1,7 @@
+commit e7af6dcbfdce607f70eb95e7ea7ff8152d863d0b
+Author: Dmitry Boyarintsev <skalogryz.lists@gmail.com>
+Date:   Wed Oct 12 12:01:34 2022 -0400
+
+    allow to assign shortcuts for the custom submenus
+
+M	app/main-process/appmenus.js

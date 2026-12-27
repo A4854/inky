@@ -1,0 +1,7 @@
+commit 058ce13a2dedddd9fbedc22c4b7c4ccb02c91ef6
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Aug 17 14:58:30 2023 +0200
+
+    update package.json
+
+M	app/package.json

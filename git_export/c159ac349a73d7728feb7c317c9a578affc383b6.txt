@@ -1,0 +1,8 @@
+commit c159ac349a73d7728feb7c317c9a578affc383b6
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Mon Nov 25 15:03:13 2024 +0000
+
+    Added a storylet system to the ink snippet menu
+
+A	app/main-process/ink/longer-ink-snippets/storylets.ink
+M	app/main-process/inkSnippets.js

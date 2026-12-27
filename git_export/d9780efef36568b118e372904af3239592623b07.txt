@@ -1,0 +1,7 @@
+commit d9780efef36568b118e372904af3239592623b07
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon Jun 13 16:14:36 2022 +0100
+
+    Load up project settings initial: try to call refreshProjectSettings on load and save of main ink file
+
+M	app/main-process/projectWindow.js

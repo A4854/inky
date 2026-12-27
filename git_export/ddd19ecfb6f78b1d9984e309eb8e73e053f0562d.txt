@@ -1,0 +1,9 @@
+commit ddd19ecfb6f78b1d9984e309eb8e73e053f0562d
+Merge: 12dde37 e7af6dc
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Oct 19 08:53:49 2022 +0100
+
+    Merge pull request #436 from skalogryz/master
+    
+    allow to assign shortcuts for the custom submenus
+

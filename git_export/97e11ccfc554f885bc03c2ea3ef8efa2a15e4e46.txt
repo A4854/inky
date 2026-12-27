@@ -1,0 +1,9 @@
+commit 97e11ccfc554f885bc03c2ea3ef8efa2a15e4e46
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 29 18:55:30 2022 +0100
+
+    Added storing external functions
+    
+    Added this.externals to inkFilesSymbols which stores external names. Also added InkFileSymbols.prototype.getCachedExternals which can be used in other places.
+
+M	app/renderer/inkFileSymbols.js

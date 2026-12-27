@@ -1,0 +1,7 @@
+commit 08731f1714296b21417e41089e22d2bbf2045585
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon May 13 11:34:46 2024 +0100
+
+    Ensure that project saving is atomic, and ignore any fileWatcher callbacks while we're in the middle of saving
+
+M	app/renderer/inkProject.js

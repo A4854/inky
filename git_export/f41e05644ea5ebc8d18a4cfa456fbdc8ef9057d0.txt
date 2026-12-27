@@ -1,0 +1,7 @@
+commit f41e05644ea5ebc8d18a4cfa456fbdc8ef9057d0
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 11:06:50 2022 +0100
+
+    inkjs version in inkjs-version.txt
+
+M	app/main-process/ink/inkjs-compatible/inkjs-version.txt

@@ -1,0 +1,7 @@
+commit e72742696ef82580263f7224c9b67a2ac06c8363
+Merge: 17f93bc f92c403
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 10:37:18 2022 +0100
+
+    Merge branch 'ink-project-settings-file'
+

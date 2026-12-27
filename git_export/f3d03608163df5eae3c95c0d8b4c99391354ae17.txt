@@ -1,0 +1,8 @@
+commit f3d03608163df5eae3c95c0d8b4c99391354ae17
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 16 13:25:34 2022 +0100
+
+    Add 1px border to separate the two side bar panels
+
+M	app/renderer/main.css
+M	app/renderer/navView.js

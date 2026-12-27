@@ -1,0 +1,8 @@
+commit 3e8ea48d00e15adeede748956370b2e6973a5511
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 14:22:09 2024 +0200
+
+    [WIP] latest libs
+
+M	app/package-lock.json
+M	app/package.json

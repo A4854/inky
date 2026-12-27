@@ -1,0 +1,9 @@
+commit acce1b6292d2bd4a7c09b2e8ef3bd9adeaded55b
+Merge: 6ab60dc e57017c
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri Mar 24 06:31:45 2023 +0000
+
+    Merge pull request #471 from smwhr/0.15.0/no-github-workflow
+    
+    Update to latest inkjs (2.2.1)
+

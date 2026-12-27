@@ -1,0 +1,7 @@
+commit a3a45eaecc9289505d919ce776ff0fffb80734a9
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 16 08:50:44 2022 +0100
+
+    fix for view menu not being found due to new accelerator in name
+
+M	app/main-process/projectWindow.js

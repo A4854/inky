@@ -1,0 +1,9 @@
+commit b9a3dd131d66583ce4ca79cba870414bbdaa3c97
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed May 15 13:41:16 2024 +0100
+
+    Fixed to local build scripts, especially for building for mac on mac
+
+M	BUILD_FOR_MAC.command
+M	BUILD_PACKAGE.command
+M	resources/appdmg.json

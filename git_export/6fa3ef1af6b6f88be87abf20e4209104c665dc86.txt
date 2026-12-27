@@ -1,0 +1,9 @@
+commit 6fa3ef1af6b6f88be87abf20e4209104c665dc86
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue Jun 14 09:42:51 2022 +0100
+
+    Ability to add customisable ink snippets in settings JSON. Refresh menus/snippets as you change project window.
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js

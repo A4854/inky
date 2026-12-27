@@ -1,0 +1,9 @@
+commit 7db4bb8eb8858202ec402945c8b1f478c19574e0
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon Jul 11 16:58:35 2022 +0100
+
+    Some dark theme tweaks
+
+M	app/renderer/contrast.css
+M	app/renderer/dark.css
+M	app/renderer/focus.css

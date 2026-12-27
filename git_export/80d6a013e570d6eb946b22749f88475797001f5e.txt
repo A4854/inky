@@ -1,0 +1,10 @@
+commit 80d6a013e570d6eb946b22749f88475797001f5e
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed May 15 14:16:14 2024 +0100
+
+    Oh, mac universal builds seem to work after all? yay!
+
+M	.gitignore
+M	BUILD_FOR_MAC.command
+M	BUILD_PACKAGE.command
+M	resources/appdmg.json

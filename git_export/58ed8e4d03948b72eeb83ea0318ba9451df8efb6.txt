@@ -1,0 +1,7 @@
+commit 58ed8e4d03948b72eeb83ea0318ba9451df8efb6
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 18:22:22 2023 +0100
+
+    restore appdmg
+
+M	BUILD_FOR_MAC.command

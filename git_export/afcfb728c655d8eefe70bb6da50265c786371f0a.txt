@@ -1,0 +1,7 @@
+commit afcfb728c655d8eefe70bb6da50265c786371f0a
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Tue May 17 17:14:48 2022 +0100
+
+    Upgrade title in knot browser to show current filename
+
+M	app/renderer/navView.js

@@ -1,0 +1,10 @@
+commit 3d46aa92bf1572797f35d338bf75e37bb047f2e3
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue May 5 14:28:00 2026 +0100
+
+    Tahoe compatible icon that won't get sent to squircle jail
+
+M	app/package-lock.json
+M	app/renderer/about/icon256.png
+A	resources/Icon.icns
+M	resources/Icon1024.png

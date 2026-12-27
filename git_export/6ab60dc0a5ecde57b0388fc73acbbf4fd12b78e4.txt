@@ -1,0 +1,10 @@
+commit 6ab60dc0a5ecde57b0388fc73acbbf4fd12b78e4
+Merge: f52c6e8 b9e7411
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Nov 10 09:29:56 2022 +0000
+
+    Merge pull request #427 from LeopoldTal/respect-reduced-motion
+    
+    Disable web animations when the user prefers reduced motion
+
+MM	app/export-for-web-template/main.js

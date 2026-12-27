@@ -1,0 +1,8 @@
+commit 5236807106fc3e2912f2417501b4eb53629dfef4
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Fri Jul 8 10:45:02 2022 +0100
+
+    add ink snippet for printing a or  an correctly
+
+A	app/main-process/ink/longer-ink-snippets/a_or_an.ink
+M	app/main-process/inkSnippets.js

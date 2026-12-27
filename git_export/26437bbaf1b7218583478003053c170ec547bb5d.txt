@@ -1,0 +1,8 @@
+commit 26437bbaf1b7218583478003053c170ec547bb5d
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 13:00:07 2022 +0100
+
+    Redo the knot/file window toggling code to enable both to be open at the same time. (Built relatively extensibly, so if we wanted to add another browser window here it should lay itself out correctly.)
+
+M	app/renderer/index.html
+M	app/renderer/navView.js

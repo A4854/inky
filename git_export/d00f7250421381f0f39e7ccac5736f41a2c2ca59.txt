@@ -1,0 +1,9 @@
+commit d00f7250421381f0f39e7ccac5736f41a2c2ca59
+Merge: baeae11 e667622
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 5 10:06:05 2024 +0100
+
+    Merge pull request #476 from msaveleva/localization-ru
+    
+    Added Russian localization
+

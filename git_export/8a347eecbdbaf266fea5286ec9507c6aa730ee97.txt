@@ -1,0 +1,9 @@
+commit 8a347eecbdbaf266fea5286ec9507c6aa730ee97
+Merge: b014a34 c6df83c
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 11:02:46 2022 +0100
+
+    Merge pull request #417 from smwhr/master
+    
+    Upgrade inkjs version
+

@@ -1,0 +1,8 @@
+commit 1494695aecec5e9a3953afc0632b3c52340ea8d9
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 14:41:15 2022 +0100
+
+    add a bit of text to the empty knot window
+
+M	app/renderer/main.css
+M	app/renderer/navView.js

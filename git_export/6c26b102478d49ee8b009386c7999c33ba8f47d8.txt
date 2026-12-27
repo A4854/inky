@@ -1,0 +1,8 @@
+commit 6c26b102478d49ee8b009386c7999c33ba8f47d8
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 14:48:21 2024 +0200
+
+    cleanup
+
+M	app/main-process/main.js
+M	app/renderer/toolbarView.js

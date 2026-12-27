@@ -1,0 +1,7 @@
+commit 3f9fe0dcc7b5d96d9dd3fe12240906f57542b319
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 13:01:30 2022 +0100
+
+    Finally got drag and drop files onto app icon working (when not already launched)
+
+M	app/main-process/main.js

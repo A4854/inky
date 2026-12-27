@@ -1,0 +1,10 @@
+commit fa22d217a3124d1d85c43aceb92460749f556800
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Wed Oct 16 09:39:40 2024 +0100
+
+    add two new list functions to the snippets menu
+    
+    LIST_NEXT and LIST_PREV return the next and previous value in the list, for lists whose values are NOT numerically consecutive
+
+A	app/main-process/ink/longer-ink-snippets/list_prev_next.ink
+M	app/main-process/inkSnippets.js

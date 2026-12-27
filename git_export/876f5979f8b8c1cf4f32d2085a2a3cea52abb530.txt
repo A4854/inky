@@ -1,0 +1,9 @@
+commit 876f5979f8b8c1cf4f32d2085a2a3cea52abb530
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri May 17 11:33:44 2024 +0100
+
+    BUILD_PACKAGE now uses build-package.js. Only do codesigning and zipping/dmg if explicitly requested since it can take ages and is only necessary for BUILD_PACKAGE really when doing a release (but make extra mac .command for the mac build since I'd find that handy)
+
+A	BUILD_FOR_MAC_SIGN_AND_MAKE_DMG.command
+M	BUILD_PACKAGE.command
+M	app/build-package.js

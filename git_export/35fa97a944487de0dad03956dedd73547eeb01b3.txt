@@ -1,0 +1,20 @@
+commit 35fa97a944487de0dad03956dedd73547eeb01b3
+Merge: 12f1e5d 867d46d
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 6 10:32:08 2024 +0100
+
+    Merge branch 'master' of https://github.com/inkle/inky into electron-upgrade
+    
+    My conflict resolution was almost entirely to accept the electron-upgrade branch changes.
+    
+    # Conflicts:
+    #       BUILD_FOR_MAC.command
+    #       BUILD_PACKAGE.command
+    #       app/main-process/appmenus.js
+    #       app/package-lock.json
+    #       app/package.json
+
+MM	BUILD_FOR_MAC.command
+MM	BUILD_FOR_WINDOWS.bat
+MM	BUILD_PACKAGE.command
+MM	app/main-process/main.js

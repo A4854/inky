@@ -1,0 +1,7 @@
+commit 9f09ee6bf2bbc814e9e784e64c62d527bcd7b29c
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Sun May 29 22:59:16 2022 +0100
+
+    Separate section in knot index for external functions
+
+M	app/renderer/navView.js

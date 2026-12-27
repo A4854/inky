@@ -1,0 +1,9 @@
+commit 5750781359722d819ca1ff3e03be1dbfd8725db3
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 14:52:56 2022 +0100
+
+    fix too-dark navigation tooltip text in non-default themes
+
+M	app/renderer/contrast.css
+M	app/renderer/dark.css
+M	app/renderer/focus.css

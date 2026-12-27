@@ -1,0 +1,7 @@
+commit c98cc70644baba1bec7cac2ce27440025d119c3a
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 16:08:33 2024 +0200
+
+    upgrade to node20 + dito
+
+M	.github/workflows/build-executables.yaml

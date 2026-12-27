@@ -1,0 +1,7 @@
+commit 699c4b4c82af700077075dc3cfefe82a7daa7403
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 16 13:06:07 2022 +0100
+
+    Remove rogue snippet
+
+M	app/main-process/inkSnippets.js

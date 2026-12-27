@@ -1,0 +1,9 @@
+commit d2e06f4211a6d1f9cdfaa294912ceabc1c34234f
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 12:46:15 2022 +0100
+
+    Refactor menus so that they refresh more robustly with zoom/theme. WIP getting drag/drop ink file onto app to work.
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js

@@ -1,0 +1,7 @@
+commit 3d1a2ec552637bb36b8c5c3770c5ac56dca1b2e0
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 16 08:51:08 2022 +0100
+
+    Fix for accessing null aceSession
+
+M	app/renderer/inkFile.js

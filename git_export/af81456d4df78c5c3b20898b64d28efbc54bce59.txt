@@ -1,0 +1,7 @@
+commit af81456d4df78c5c3b20898b64d28efbc54bce59
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 16 08:51:16 2022 +0100
+
+    Move function
+
+M	app/renderer/navView.js

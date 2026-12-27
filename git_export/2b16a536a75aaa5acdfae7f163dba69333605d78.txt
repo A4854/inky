@@ -1,0 +1,22 @@
+commit 2b16a536a75aaa5acdfae7f163dba69333605d78
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 16:23:54 2023 +0100
+
+    update
+
+A	.github/workflows/build-executables.yml
+M	BUILD_FOR_LINUX.sh
+M	BUILD_FOR_MAC.command
+M	BUILD_FOR_WINDOWS.bat
+M	BUILD_PACKAGE.command
+M	app/export-for-web-template/main.js
+M	app/export-for-web-template/style.css
+M	app/main-process/ink/inkjs-compatible/ink-engine-runtime.pdb
+M	app/main-process/ink/inkjs-compatible/ink_compiler.pdb
+M	app/main-process/ink/inkjs-compatible/inkjs-version.txt
+M	app/main-process/ink/inkjs-compatible/inklecate.pdb
+M	app/main-process/ink/inkjs-compatible/inklecate_linux
+M	app/main-process/ink/inkjs-compatible/inklecate_mac
+M	app/main-process/ink/inkjs-compatible/inklecate_win.exe
+M	app/package.json
+M	app/renderer/about/icon256.png

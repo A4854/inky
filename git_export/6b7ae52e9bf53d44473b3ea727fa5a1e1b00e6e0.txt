@@ -1,0 +1,16 @@
+commit 6b7ae52e9bf53d44473b3ea727fa5a1e1b00e6e0
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Oct 19 19:23:45 2022 +0100
+
+    ink 1.1.1 with dynamic tags fixes, and support choice tags in player view
+
+M	app/main-process/ink/ink-engine-runtime.pdb
+M	app/main-process/ink/ink_compiler.pdb
+M	app/main-process/ink/inklecate.pdb
+M	app/main-process/ink/inklecate_linux
+M	app/main-process/ink/inklecate_mac
+M	app/main-process/ink/inklecate_win.exe
+M	app/main-process/ink/version.txt
+M	app/main-process/inklecate.js
+M	app/renderer/main.css
+M	app/renderer/playerView.js

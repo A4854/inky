@@ -1,0 +1,9 @@
+commit f92c4039a71f5404f3eaeb4f6d5b38e606bea833
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 10:16:16 2022 +0100
+
+    Allow recursive custom ink snippets menu
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js

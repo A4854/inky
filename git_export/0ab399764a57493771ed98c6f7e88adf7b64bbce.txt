@@ -1,0 +1,9 @@
+commit 0ab399764a57493771ed98c6f7e88adf7b64bbce
+Merge: 436f119 caafe73
+Author: Ju/Smwhr <ju@smwhr.net>
+Date:   Thu Aug 17 15:59:43 2023 +0200
+
+    Merge pull request #2 from smwhr/with-workflow
+    
+    With workflow
+

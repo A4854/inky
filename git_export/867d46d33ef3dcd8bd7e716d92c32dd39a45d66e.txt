@@ -1,0 +1,9 @@
+commit 867d46d33ef3dcd8bd7e716d92c32dd39a45d66e
+Merge: d00f725 d519b51
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 5 10:08:35 2024 +0100
+
+    Merge pull request #475 from jesusnoseq/update-unity-plugin-link
+    
+    Update unity asset store plugin link
+

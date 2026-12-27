@@ -1,0 +1,7 @@
+commit 613b69b6a302f1a01043fa7f033e53deb1d41b9a
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue May 5 10:40:14 2026 +0100
+
+    Update notarization keychain profile name
+
+M	app/build-package.js

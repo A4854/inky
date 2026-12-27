@@ -1,0 +1,12 @@
+commit b4f325296a74d740d2fed53c5137928104c25c1a
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue May 14 13:51:17 2024 +0100
+
+    Revert previous modifications to build scripts that might've been desirable long term but prevent me building in the short term. Stop using appdmg because it doesn't work on Apple Silicon macs due to our current dependency on ancient version of Node.
+
+M	BUILD_FOR_LINUX.sh
+M	BUILD_FOR_MAC.command
+M	BUILD_FOR_WINDOWS.bat
+M	BUILD_PACKAGE.command
+M	app/package-lock.json
+M	app/package.json

@@ -1,0 +1,7 @@
+commit c4d8275625ec5515dcb71fb6adca3fdda6930a74
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Wed May 11 11:35:53 2022 +0100
+
+    Fix compilation error in js file
+
+M	app/renderer/controller.js

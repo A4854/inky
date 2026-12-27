@@ -1,0 +1,8 @@
+commit 9f3f690c1e2f44bb58d6228bcdb2980435a52ea6
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Wed Mar 19 12:11:49 2025 +0000
+
+    add a list to number tracking system snippet
+
+A	app/main-process/ink/longer-ink-snippets/listToNumber.ink
+M	app/main-process/inkSnippets.js

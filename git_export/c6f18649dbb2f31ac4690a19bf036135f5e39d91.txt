@@ -1,0 +1,11 @@
+commit c6f18649dbb2f31ac4690a19bf036135f5e39d91
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Mon Jun 20 20:00:32 2022 +0100
+
+    Updated InkProject.js for latest electron
+    
+    Removed need for dialog module, updated ipc to use ipcRenderer module name
+
+M	app/main-process/main.js
+M	app/renderer/inkProject.js
+M	app/renderer/toolbarView.js

@@ -1,0 +1,7 @@
+commit 31a042d125741aee30e046c94b5e4245d372255d
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue May 5 12:54:12 2026 +0100
+
+    Version 0.15.2
+
+M	app/package.json

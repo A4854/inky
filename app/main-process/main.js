@@ -1,11 +1,3 @@
-// 全局异常捕获（放在最前面）
-process.on('uncaughtException', (err) => {
-    console.error('Uncaught Exception:', err);
-});
-process.on('unhandledRejection', (reason, promise) => {
-    console.error('Unhandled Rejection at:', promise, 'reason:', reason);
-});
-
 import { app, BrowserWindow, ipcMain, dialog, Menu } from 'electron';
 import i18n from './i18n/i18n.js';
 import { ProjectWindow } from './projectWindow.js';
@@ -87,15 +79,10 @@ app.on('before-quit', () => {
     isQuitting = true;
 });
 
+
 // ---------- app ready ----------
 app.on('ready', () => {
-    app.on('window-all-closed', () => {
-        if (process.platform !== 'darwin' || isQuitting) {
-            app.quit();
-        }
-    });
 
-    // 设置菜单回调
     AppMenus.setCallbacks({
         new: () => ProjectWindow.createEmpty(),
         newInclude: () => {
@@ -103,7 +90,6 @@ app.on('ready', () => {
             if (win) win.newInclude();
         },
         open: () => {
-            console.log('Test!');
             ProjectWindow.open();
         },
         clearRecent: () => {
@@ -206,8 +192,6 @@ app.on('ready', () => {
         }
     });
 
-    console.log('Testing!');
-
     // 初始化菜单数据
     AppMenus.setRecentFiles(ProjectWindow.getRecentFiles());
     AppMenus.setTheme(ProjectWindow.getViewSettings().theme);
@@ -261,6 +245,12 @@ app.on('ready', () => {
     DocumentationWindow.changeTheme(theme);
 
     hasFinishedLaunch = true;
+});
+
+app.on('window-all-closed', () => {
+    if (process.platform !== 'darwin' || isQuitting) {
+        app.quit();
+    }
 });
 
 // ---------- 退出清理 ----------

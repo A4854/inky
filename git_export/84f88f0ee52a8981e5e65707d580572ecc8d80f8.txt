@@ -1,0 +1,7 @@
+commit 84f88f0ee52a8981e5e65707d580572ecc8d80f8
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 21:05:20 2022 +0100
+
+    couple of minor fixes that seemed to be required
+
+M	app/renderer/inkProject.js

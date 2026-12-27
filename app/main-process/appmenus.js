@@ -5,7 +5,6 @@ import { snippets } from "./inkSnippets.js";
 import i18n from "./i18n/i18n.js";
 const { template } = lodash;
 const app = electron.app;
-const ipc = electron.ipcMain;
 const dialog = electron.dialog;
 const _ = lodash;
 const Menu = electron.Menu;
@@ -13,29 +12,35 @@ const ProjectWindow = { ProjectWindow: ProjectWindow$0 }.ProjectWindow;
 const inkSnippets = { snippets }.snippets;
 let recentFiles = [];
 let customInkSnippets = [];
-let theme = null;
 let zoom = null;
 let animationEnabled = null;
 let autoCompleteDisabled = null; // default on
 let callbacks = {};
-function refresh() {
-    let themes = [];
-    // Create the themes menu, with the correct current theme ticked
-    for (const t of ['light', 'dark', 'contrast', 'focus']) {
-        themes.push({
+let themeList = ['light', 'dark', 'contrast', 'focus']
+
+
+function buildThemeMenu(currentTheme, themeList) {
+    let _themes = [];
+    for (const t of themeList) {
+        _themes.push({
             label: t.substring(0, 1).toUpperCase() + t.substring(1),
             type: 'radio',
-            checked: t === theme,
-            click: () => {
-                theme = t;
-                ProjectWindow.all().forEach(window => {
-                    window.browserWindow.webContents.send('change-theme', t);
-                    callbacks.changeTheme(t);
-                });
-            }
+            checked: t === currentTheme,
+            click: () => changeTheme(currentTheme, t)
         });
     }
-    // Create the zoom menu, with the correct current zoom ticked
+    return _themes;
+}
+
+function changeTheme(currentTheme, targetTheme){
+    if (currentTheme === targetTheme) return;
+    ProjectWindow.all().forEach(window => {
+        window.browserWindow.webContents.send('change-theme', targetTheme);
+    });
+    callbacks.changeTheme(targetTheme);
+}
+
+function buildZoomMenu() {
     let zoom_percents = [];
     for (const zoom_percent of ['50%', '75%', '100%', '125%', '150%', '175%', '200%', '250%', '300%']) {
         zoom_percents.push({
@@ -48,7 +53,39 @@ function refresh() {
             }
         });
     }
-    // Create menus for ink snippets (built in snippets)
+    return zoom_percents;
+}
+
+function buildSnippetMenuItems(menuItemsArray, parentMenuItem) {
+    // Create new custom menus
+    for (let menuItem of menuItemsArray) {
+        let templateMenuItem = {};
+        let valid = false;
+        if (menuItem.separator) {
+            templateMenuItem.type = "separator";
+            valid = true;
+        }
+        else if (menuItem.name) {
+            templateMenuItem.label = menuItem.name;
+            if (menuItem.ink) {
+                templateMenuItem.click = (item, focussedWindow) => callbacks.insertSnippet(focussedWindow, menuItem.ink);
+                valid = true;
+                if (menuItem.accelerator)
+                    templateMenuItem.accelerator = menuItem.accelerator;
+                else if (menuItem.shortcut)
+                    templateMenuItem.accelerator = menuItem.shortcut;
+            }
+            else if (menuItem.submenu && Array.isArray(menuItem.submenu)) {
+                valid = true;
+                templateMenuItem.submenu = [];
+                buildSnippetMenuItems(menuItem.submenu, templateMenuItem);
+            }
+        }
+        if (valid) parentMenuItem.submenu.push(templateMenuItem);
+    }
+}
+
+function buildInkSnippetsMenu(){
     let inkMenu = {
         label: i18n._('&Ink'),
         submenu: [],
@@ -80,51 +117,17 @@ function refresh() {
             label: i18n._(category.categoryName),
             submenu: items
         });
-        // Custom snippets are added later during a callback after settings has been loaded  
+
     }
-    // Remember how many built in menu items we have so we can
-    
-    // remove any custom ones when refreshing them.
-    let inkMenuOriginalCount = 0;
-    inkMenuOriginalCount = inkMenu.submenu.length;
-    // Recursively convert our settings format into the Electron template menu format.
-    // Very similar, but we rename things a bit and turn "ink" into a callback.
-    if (Array.isArray(customInkSnippets) && customInkSnippets.length > 0) {
+    if (customInkSnippets.length > 0) {
         // Add separator between built-in and custom snippets
         inkMenu.submenu.push({ type: "separator" });
-        function createSnippetMenuItems(menuItemsArray, parentMenuItem) {
-            if (!Array.isArray(menuItemsArray))
-                return;
-            // Create new custom menus
-            for (let menuItem of menuItemsArray) {
-                let templateMenuItem = {};
-                let valid = false;
-                if (menuItem.separator) {
-                    templateMenuItem.type = "separator";
-                    valid = true;
-                }
-                else if (menuItem.name) {
-                    templateMenuItem.label = menuItem.name;
-                    if (menuItem.ink) {
-                        templateMenuItem.click = (item, focussedWindow) => callbacks.insertSnippet(focussedWindow, menuItem.ink);
-                        valid = true;
-                        if (menuItem.accelerator)
-                            templateMenuItem.accelerator = menuItem.accelerator;
-                        else if (menuItem.shortcut)
-                            templateMenuItem.accelerator = menuItem.shortcut;
-                    }
-                    else if (menuItem.submenu && Array.isArray(menuItem.submenu)) {
-                        valid = true;
-                        templateMenuItem.submenu = [];
-                        createSnippetMenuItems(menuItem.submenu, templateMenuItem);
-                    }
-                }
-                if (valid)
-                    parentMenuItem.submenu.push(templateMenuItem);
-            }
-        }
-        createSnippetMenuItems(customInkSnippets, inkMenu);
+        buildSnippetMenuItems(customInkSnippets, inkMenu);
     }
+    return inkMenu;
+}
+
+function buildRecentFilesMenu() {
     let recentFilesSubmenu = recentFiles.map((path) => ({
         label: path,
         click: () => ProjectWindow.open(path)
@@ -144,6 +147,14 @@ function refresh() {
             click: callbacks.clearRecent
         });
     }
+    return recentFilesSubmenu;
+}
+
+function refresh() {
+    let themes = buildThemeMenu(themeList[0], themeList); 
+    let zoom_percents = buildZoomMenu();
+    let inkMenu =  buildInkSnippetsMenu();
+    let recentFilesSubmenu = buildRecentFilesMenu();    
     // Finally, put everything together into the full menu template
     let menuTemplate = [
         {
@@ -392,7 +403,7 @@ function refresh() {
             ]
         },
     ];
-    // Customise menus for the specific platform
+    
     const name = app.getName();
     const aboutWindowLabel = i18n._('About ') + name;
     // Mac specific menus
@@ -458,13 +469,17 @@ function refresh() {
     const menu = Menu.buildFromTemplate(menuTemplate);
     Menu.setApplicationMenu(menu);
 }
+
 export const AppMenus = {
     setCallbacks: (c) => { callbacks = c; },
     setRecentFiles: (files) => { recentFiles = files; },
-    setTheme: (t) => theme = t,
+    setTheme: (t) => changeTheme(null, t),
     setZoom: (z) => zoom = z,
     setAnimationEnabled: (e) => animationEnabled = e,
     setAutoCompleteDisabled: (e) => autoCompleteDisabled = e,
-    setCustomSnippetMenus: (snippets) => { customInkSnippets = snippets; },
+    setCustomSnippetMenus: (snippets) => { 
+        if (!Array.isArray(snippets)) { snippets = [] };
+        customInkSnippets = snippets; 
+    },
     refresh: refresh
 };

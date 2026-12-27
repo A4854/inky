@@ -1,0 +1,9 @@
+commit a96d6235d404e93c4e140beb504e1d1330e05d24
+Author: Leila <hello@acaffeinated.dev>
+Date:   Sat Oct 29 21:44:59 2022 -0400
+
+    Resolved issue with certain diacritics
+    
+    Removed Verdana font so previewer uses the system font first, which has support for all diacritics as far as I've been able to tell between iOS and Windows.
+
+M	app/renderer/main.css

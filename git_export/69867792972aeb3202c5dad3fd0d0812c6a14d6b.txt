@@ -1,0 +1,8 @@
+commit 69867792972aeb3202c5dad3fd0d0812c6a14d6b
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Tue May 17 10:43:17 2022 +0100
+
+    Fix floating "+ include" section; footer now separate from the nav-view, but toggled independently.
+
+M	app/renderer/index.html
+M	app/renderer/navView.js

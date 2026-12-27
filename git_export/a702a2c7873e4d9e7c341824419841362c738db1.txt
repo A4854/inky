@@ -1,0 +1,7 @@
+commit a702a2c7873e4d9e7c341824419841362c738db1
+Author: Maria Saveleva <mariiasaveleva@gmail.com>
+Date:   Thu Jun 1 20:47:09 2023 +0300
+
+    Added Finnish localization
+
+A	app/main-process/i18n/fi-FI.json

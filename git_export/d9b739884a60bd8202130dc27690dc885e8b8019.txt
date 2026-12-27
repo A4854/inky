@@ -1,0 +1,9 @@
+commit d9b739884a60bd8202130dc27690dc885e8b8019
+Author: chapinel <71669379+chapinel@users.noreply.github.com>
+Date:   Tue May 17 16:51:49 2022 -0700
+
+    adding character checks for sidebar links
+    
+    added checks for commas and exclamation marks and fixed the behavior for backticks. moved the quotation check before the dash checks.
+
+M	build/createDocumentnavigation.js

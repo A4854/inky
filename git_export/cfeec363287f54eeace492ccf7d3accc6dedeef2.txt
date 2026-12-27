@@ -1,0 +1,10 @@
+commit cfeec363287f54eeace492ccf7d3accc6dedeef2
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Mon May 2 16:10:53 2022 +0100
+
+    Small Corrections
+    
+    Correcting a few small corrections
+
+M	app/renderer/main.css
+M	app/renderer/playerView.js

@@ -1,0 +1,14 @@
+commit a427fd1eca8cf4a0d3c76164c93def6fe17b2151
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri Jun 7 11:50:05 2024 +0100
+
+    ink v1.2.0
+
+M	app/main-process/ink/ink-engine-runtime.pdb
+M	app/main-process/ink/ink-engine-runtime.xml
+M	app/main-process/ink/ink_compiler.pdb
+M	app/main-process/ink/inklecate.pdb
+M	app/main-process/ink/inklecate_linux
+M	app/main-process/ink/inklecate_mac
+M	app/main-process/ink/inklecate_win.exe
+M	app/main-process/ink/version.txt

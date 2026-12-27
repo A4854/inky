@@ -1,0 +1,7 @@
+commit 5aa15743443a7c9efd8350b4f149e72dd99d3134
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 16:26:03 2023 +0100
+
+    rename workflow extension
+
+R100	.github/workflows/build-executables.yml	.github/workflows/build-executables.yaml

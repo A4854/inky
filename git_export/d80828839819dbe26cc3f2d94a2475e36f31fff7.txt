@@ -1,0 +1,7 @@
+commit d80828839819dbe26cc3f2d94a2475e36f31fff7
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 18:00:21 2023 +0100
+
+    feeling tired of windows already
+
+M	.github/workflows/build-executables.yaml

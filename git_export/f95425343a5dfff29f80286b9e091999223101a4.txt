@@ -1,0 +1,10 @@
+commit f95425343a5dfff29f80286b9e091999223101a4
+Merge: 35fa97a a96d623
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 6 10:48:30 2024 +0100
+
+    Merge pull request #446 from acaffeinateddev/DiacriticFix
+    
+    Resolved issue with certain diacritics
+
+MM	app/renderer/main.css

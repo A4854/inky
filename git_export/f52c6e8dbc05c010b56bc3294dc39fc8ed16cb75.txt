@@ -1,0 +1,9 @@
+commit f52c6e8dbc05c010b56bc3294dc39fc8ed16cb75
+Merge: 0049b71 6d3fa9f
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Nov 10 09:28:23 2022 +0000
+
+    Merge pull request #449 from elliotherriman/web-player-image-scrolling-fix
+    
+    Updated continueStory to fix issue with image tags and scrolling
+

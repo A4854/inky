@@ -1,0 +1,8 @@
+commit aec8b9adef9de38192ad00c9d600c91a5a3ff8a7
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri May 17 11:14:40 2024 +0100
+
+    build-package.js now working on windows, and called from BUILD_FOR_WINDOWS.bat
+
+M	BUILD_FOR_WINDOWS.bat
+M	app/build-package.js

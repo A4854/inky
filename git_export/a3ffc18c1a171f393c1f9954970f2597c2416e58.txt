@@ -1,0 +1,7 @@
+commit a3ffc18c1a171f393c1f9954970f2597c2416e58
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 16:42:34 2023 +0100
+
+    windows
+
+M	.github/workflows/build-executables.yaml

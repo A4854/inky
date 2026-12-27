@@ -1,0 +1,7 @@
+commit e42d4f92b95691a2e87740e20775ee7977c4465a
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 10:49:57 2022 +0100
+
+    Revert loadTestInk variable
+
+M	app/renderer/controller.js

@@ -1,0 +1,8 @@
+commit c07eb3a50cb1c36cae12e0c926655403e33643d7
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Fri Sep 12 13:16:48 2025 +0100
+
+    Add a snippet for a "type_of" function
+
+A	app/main-process/ink/longer-ink-snippets/type_of.ink
+M	app/main-process/inkSnippets.js

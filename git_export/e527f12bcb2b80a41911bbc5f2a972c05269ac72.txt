@@ -1,0 +1,7 @@
+commit e527f12bcb2b80a41911bbc5f2a972c05269ac72
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 16:17:31 2024 +0200
+
+    arm64 -> arm64
+
+M	.github/workflows/build-executables.yaml

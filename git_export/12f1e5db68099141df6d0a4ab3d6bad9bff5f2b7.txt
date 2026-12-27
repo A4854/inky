@@ -1,0 +1,7 @@
+commit 12f1e5db68099141df6d0a4ab3d6bad9bff5f2b7
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed May 22 10:20:49 2024 +0100
+
+    Just use nodeIntegration and turn off contextIsolation in about window to allow old code to still work that shows version numbers
+
+M	app/main-process/aboutWindow.js

@@ -1,0 +1,7 @@
+commit 61f1b1204a0a9d2b10b228f7371d136e0c543caf
+Author: Korman <korman@qq.com>
+Date:   Sat Jun 24 20:59:09 2023 +0800
+
+    Fix an untranslated word
+
+M	app/main-process/i18n/zh-CN.json

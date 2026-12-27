@@ -1,0 +1,7 @@
+commit c265705ed9ad6d1a52e8f4ed2a82a0a5af027614
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu May 19 21:36:05 2022 +0100
+
+    Fix for add include button
+
+M	app/renderer/navView.js

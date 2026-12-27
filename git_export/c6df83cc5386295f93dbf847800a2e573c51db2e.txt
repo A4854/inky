@@ -1,0 +1,8 @@
+commit c6df83cc5386295f93dbf847800a2e573c51db2e
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Wed Jun 8 18:09:42 2022 +0200
+
+    upgrade inkjs version
+
+M	app/package-lock.json
+M	app/package.json

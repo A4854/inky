@@ -1,0 +1,11 @@
+commit b8b6b10d84d8d5b8895548b4ce459e0fae9a31e6
+Author: greencloversguy <35625742+greencloversguy@users.noreply.github.com>
+Date:   Mon May 2 12:58:34 2022 +0100
+
+    Update sideview look and Include Footer
+    
+    Updated the sideview so that it split in half to show both knot/stitch view and files view. Updated include to make sure it was in right position in sideview and click events still work.
+
+M	app/renderer/index.html
+M	app/renderer/main.css
+M	app/renderer/navView.js

@@ -1,0 +1,9 @@
+commit baeae11e5966e2c6a6130090f6d0d9155b1545d2
+Merge: 6ac1420 a702a2c
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 5 10:04:43 2024 +0100
+
+    Merge pull request #477 from msaveleva/localization/fn
+    
+    Added Finnish localization
+

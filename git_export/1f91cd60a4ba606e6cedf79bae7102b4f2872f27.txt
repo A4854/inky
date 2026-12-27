@@ -1,0 +1,7 @@
+commit 1f91cd60a4ba606e6cedf79bae7102b4f2872f27
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 17:48:04 2023 +0100
+
+    use 7z on windows
+
+M	.github/workflows/build-executables.yaml

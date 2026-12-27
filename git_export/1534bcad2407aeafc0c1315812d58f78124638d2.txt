@@ -1,0 +1,9 @@
+commit 1534bcad2407aeafc0c1315812d58f78124638d2
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sat May 14 16:27:46 2022 +0100
+
+    Update BUILD_FOR_WINDOWS.bat
+    
+    Fixed build for Windows by adding "npm exec" command line call.
+
+M	BUILD_FOR_WINDOWS.bat

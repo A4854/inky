@@ -1,0 +1,12 @@
+commit f6f28033ed8961b6a6da8226814781fc4d3d8432
+Author: A4854 <1228795456@qq.com>
+Date:   Tue Aug 25 03:32:07 2026 +0800
+
+    - Upgrade electron from 30.0.4 to 43.4.1 (major version bump)
+    - Upgrade @electron/packager from 18.x to 20.3.0
+    - Fix  exports issue via patch-package (adds ./package.json export)
+
+M	app/build-package.js
+M	app/package-lock.json
+M	app/package.json
+D	resources/Icon.icns

@@ -1,0 +1,9 @@
+commit 8d491d56fc3e2ab8ce177cfa90551894b1f6d998
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri May 17 11:16:17 2024 +0100
+
+    BUILD_FOR_MAC.command now uses build-package.js too
+
+M	BUILD_FOR_MAC.command
+D	BUILD_FOR_MAC2.command
+A	resources/Icon.icns

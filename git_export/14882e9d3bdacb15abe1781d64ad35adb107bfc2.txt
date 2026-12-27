@@ -1,0 +1,9 @@
+commit 14882e9d3bdacb15abe1781d64ad35adb107bfc2
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 16:00:18 2022 +0100
+
+    Add windows accelerators to menus (as per https://github.com/inkle/inky/pull/388)
+    
+    Thanks to @lunarcloud
+
+M	app/main-process/appmenus.js

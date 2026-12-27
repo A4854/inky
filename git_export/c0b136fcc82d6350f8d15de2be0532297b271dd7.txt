@@ -1,0 +1,8 @@
+commit c0b136fcc82d6350f8d15de2be0532297b271dd7
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 16 09:08:20 2022 +0100
+
+    Fix for file selection due to bug in knot/stitch selection
+
+M	app/package-lock.json
+M	app/renderer/navView.js

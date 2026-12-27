@@ -1,0 +1,7 @@
+commit b31a7c34370cc41a7b786c485488630b8242c77f
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 15:30:46 2022 +0100
+
+    Don't allow inky to undo the text content changing as a result of a load from disk
+
+M	app/renderer/inkFile.js

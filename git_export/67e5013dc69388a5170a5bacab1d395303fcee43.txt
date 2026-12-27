@@ -1,0 +1,7 @@
+commit 67e5013dc69388a5170a5bacab1d395303fcee43
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 18:55:01 2022 +0100
+
+    sort include files into the order defined in core.ink (ignores includes in includes for now because it gets complicated, and I mean, honestly)
+
+M	app/renderer/inkProject.js

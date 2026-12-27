@@ -1,0 +1,9 @@
+commit 34004a94a9b71b303ae6f27af587be16501682ee
+Merge: b4f3252 e219044
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 5 10:03:22 2024 +0100
+
+    Merge pull request #491 from allaze-eroler/patch-1
+    
+    Update main.js with the ability to ignore empty paragraph.
+

@@ -1,0 +1,8 @@
+commit e860efc3319f17d57e05f541685e3bc7b24e089b
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Sep 28 14:26:17 2022 +0100
+
+    Update documentation to latest from ink repo
+
+M	app/resources/Documentation/WritingWithInk.md
+M	app/resources/Documentation/documentation.css

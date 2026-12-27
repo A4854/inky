@@ -1,0 +1,11 @@
+commit 563ca737362c655fa7177bcceaa4758ce833c094
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 22 20:46:31 2022 +0100
+
+    Separate icon for functions
+    
+    Added code to determine if a knot is a function or not.
+    Added an icon for the function.
+
+M	app/renderer/inkFileSymbols.js
+M	app/renderer/navView.js

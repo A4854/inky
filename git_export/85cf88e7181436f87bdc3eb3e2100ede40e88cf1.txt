@@ -1,0 +1,9 @@
+commit 85cf88e7181436f87bdc3eb3e2100ede40e88cf1
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 13:15:56 2022 +0100
+
+    Switch to an existing window when drag/dropping a main ink file which is already open
+
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js
+M	app/renderer/inkProject.js

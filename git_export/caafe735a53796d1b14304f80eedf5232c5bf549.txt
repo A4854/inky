@@ -1,0 +1,7 @@
+commit caafe735a53796d1b14304f80eedf5232c5bf549
+Author: Ju/Smwhr <julienzamor@gmail.com>
+Date:   Thu Aug 17 15:58:46 2023 +0200
+
+    workflows folder
+
+R100	.github/build-executables.yaml	.github/workflows/build-executables.yaml

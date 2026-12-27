@@ -1,0 +1,7 @@
+commit e7f18d0108e7c10cba01597e352bfd1576541973
+Author: Ju/Smwhr <julienzamor@gmail.com>
+Date:   Thu Aug 17 15:57:55 2023 +0200
+
+    move to .github folder
+
+R100	build-executables.yaml	.github/build-executables.yaml

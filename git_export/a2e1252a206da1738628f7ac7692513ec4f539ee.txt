@@ -1,0 +1,8 @@
+commit a2e1252a206da1738628f7ac7692513ec4f539ee
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Jun 6 10:49:49 2024 +0100
+
+    Increase default player font size (esp after font change which is a wee bit smaller)
+
+M	app/renderer/controller.js
+M	app/renderer/main.css

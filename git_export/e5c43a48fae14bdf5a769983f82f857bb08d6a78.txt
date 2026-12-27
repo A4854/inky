@@ -1,0 +1,10 @@
+commit e5c43a48fae14bdf5a769983f82f857bb08d6a78
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu May 16 14:01:48 2024 +0100
+
+    Initial version of build-package.js that will eventually handle all platforms, with just a stub in each script. Currently Mac only. And now codesigns mac universal builds!
+
+A	BUILD_FOR_MAC2.command
+A	app/build-package.js
+M	app/package.json
+M	resources/appdmg.json

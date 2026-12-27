@@ -1,0 +1,11 @@
+commit e3520839bb4b984672a55e3943c8819483867565
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon Jun 17 12:03:56 2024 +0100
+
+    Option to disable auto-complete
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js
+M	app/renderer/controller.js
+M	app/renderer/editorView.js

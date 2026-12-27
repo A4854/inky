@@ -1,0 +1,7 @@
+commit e57017c0d7ef61ca30635a36880902a443de9820
+Author: Ju/Smwhr <julienzamor@gmail.com>
+Date:   Thu Mar 23 22:21:30 2023 +0100
+
+    Remove console.log
+
+M	app/export-for-web-template/main.js

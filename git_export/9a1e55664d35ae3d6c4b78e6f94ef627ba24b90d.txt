@@ -1,0 +1,7 @@
+commit 9a1e55664d35ae3d6c4b78e6f94ef627ba24b90d
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Wed May 18 20:52:20 2022 +0100
+
+    shorter header for the knots pane
+
+M	app/renderer/navView.js

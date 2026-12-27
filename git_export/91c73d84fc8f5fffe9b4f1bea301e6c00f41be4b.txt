@@ -1,0 +1,7 @@
+commit 91c73d84fc8f5fffe9b4f1bea301e6c00f41be4b
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri May 17 10:17:26 2024 +0100
+
+    Tweak toolbar height so it's not quite so crushed up against window controls
+
+M	app/renderer/main.css

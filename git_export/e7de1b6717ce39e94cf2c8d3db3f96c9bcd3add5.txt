@@ -1,0 +1,7 @@
+commit e7de1b6717ce39e94cf2c8d3db3f96c9bcd3add5
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Sun May 29 22:58:50 2022 +0100
+
+    Fix for knot list scrolling when requested element was already visible
+
+M	app/renderer/navView.js

@@ -1,0 +1,7 @@
+commit 1e290510763c7de3aa4b7bd1a554b58e71a5f6b7
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon Jun 17 12:04:20 2024 +0100
+
+    Experimentally try setting Ace's auto complete exactMatch flag to true
+
+M	app/renderer/acesrc/ext-language_tools.js

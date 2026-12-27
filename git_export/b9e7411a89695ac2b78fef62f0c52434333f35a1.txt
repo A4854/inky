@@ -1,0 +1,14 @@
+commit b9e7411a89695ac2b78fef62f0c52434333f35a1
+Author: Leopold Tal G <leopold.tal.dg@gmail.com>
+Date:   Sat Jul 16 08:36:17 2022 +1000
+
+    Disable web animations when the user prefers reduced motion
+    
+    The [`prefers-reduced-motion` media query](https://css-tricks.com/introduction-reduced-motion-media-query/) allows users to specify an accessibility setting for less animation. Respect this in web export.
+    
+    - Scrolling: Smooth scrolling triggers seasickness, so disable it. Instant scrolling is usually preferred but would be disorienting in the context of Ink games. Instead, let the user scroll at their own pace.
+    - Fade-in: A row of flashing paragraphs can also be a vestibular trigger. Show all the paragraphs at once.
+    - Colour transitions: Not necessary for seasickness reduction, but exposes current app state more clearly.
+
+M	app/export-for-web-template/main.js
+M	app/export-for-web-template/style.css

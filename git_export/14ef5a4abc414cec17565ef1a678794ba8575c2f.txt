@@ -1,0 +1,7 @@
+commit 14ef5a4abc414cec17565ef1a678794ba8575c2f
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 15:19:59 2022 +0100
+
+    Don't attempt to load up referenced includes when the project hasn't been saved anywhere yet
+
+M	app/renderer/inkProject.js

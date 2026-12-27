@@ -1,0 +1,7 @@
+commit d79ab81d1fc0f0913f949fc25668ac996fd0307a
+Author: Ju/Smwhr <julienzamor@gmail.com>
+Date:   Thu Aug 17 15:54:56 2023 +0200
+
+    Add files via upload
+
+A	build-executables.yaml

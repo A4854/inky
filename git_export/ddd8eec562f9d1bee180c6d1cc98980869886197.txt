@@ -1,0 +1,9 @@
+commit ddd8eec562f9d1bee180c6d1cc98980869886197
+Author: greencloversguy <35625742+greencloversguy@users.noreply.github.com>
+Date:   Sun May 1 23:07:30 2022 +0100
+
+    Show Active Knot/Stitch in sidebar
+    
+    Get symbols at cursor position, find the knot/stitch if they exist and make the corresponding anchor in the sidebar active.
+
+M	app/renderer/navView.js

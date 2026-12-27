@@ -1,0 +1,7 @@
+commit 5f80644717a3a1365a6d4221c0c380806cbaed75
+Author: Elliot <elliotherriman@gmail.com>
+Date:   Thu Nov 10 18:33:57 2022 +1100
+
+    Updated continueStory to fix issue with image tags and scrolling
+
+M	app/export-for-web-template/main.js

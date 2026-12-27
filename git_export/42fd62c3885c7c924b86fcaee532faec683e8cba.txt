@@ -1,0 +1,7 @@
+commit 42fd62c3885c7c924b86fcaee532faec683e8cba
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue May 5 12:53:43 2026 +0100
+
+    ink 1.2.1 displayed version number
+
+M	app/main-process/ink/version.txt

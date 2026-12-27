@@ -1,0 +1,8 @@
+commit e667622b210cd4b1889c82f563195a8b8764653b
+Author: Maria Saveleva <mariiasaveleva@gmail.com>
+Date:   Mon May 29 02:22:26 2023 +0300
+
+    Added Russian localization
+
+A	app/main-process/i18n/ru-RU.json
+M	app/renderer/navView.js

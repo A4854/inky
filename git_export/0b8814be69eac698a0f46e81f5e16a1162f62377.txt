@@ -1,0 +1,12 @@
+commit 0b8814be69eac698a0f46e81f5e16a1162f62377
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Fri May 17 11:04:38 2024 +0100
+
+    Windows title bar fixes and custom per-platform styling to keep original behaviour.
+
+M	app/main-process/projectWindow.js
+M	app/renderer/controller.js
+M	app/renderer/index.html
+M	app/renderer/main.css
+M	app/renderer/preload.js
+M	app/renderer/toolbarView.js

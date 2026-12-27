@@ -1,0 +1,14 @@
+commit b4ee87c640eb9fc74bfa8245f1cdc70ac3782675
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue Jun 14 14:30:41 2022 +0100
+
+    Custom instruction prefix to highlight lines with (e.g.) >>>
+
+M	app/main-process/projectWindow.js
+M	app/renderer/ace-ink-mode/ace-ink.js
+M	app/renderer/contrast.css
+M	app/renderer/dark.css
+M	app/renderer/focus.css
+M	app/renderer/inkFile.js
+M	app/renderer/inkProject.js
+M	app/renderer/inkTheme.css

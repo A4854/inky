@@ -1,0 +1,9 @@
+commit 6ac142093f24dc4f37b7876cd9fab778ed85e976
+Merge: 34004a9 61f1b12
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 5 10:04:01 2024 +0100
+
+    Merge pull request #481 from korman/master
+    
+    Fix an untranslated word
+

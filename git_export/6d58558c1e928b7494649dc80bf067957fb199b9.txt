@@ -1,0 +1,7 @@
+commit 6d58558c1e928b7494649dc80bf067957fb199b9
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 15:50:01 2024 +0200
+
+    npx --yes
+
+M	.github/workflows/build-executables.yaml

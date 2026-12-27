@@ -1,0 +1,14 @@
+commit e49c1ac9e7969cee93a55835f92a90410acb32cc
+Merge: e727426 4d894a1
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 10:45:40 2022 +0100
+
+    Merge pull request #409 from GreenCloversGames/master
+    
+    Knot/Stitch navigation added to sidebar
+
+MM	app/renderer/ace-ink-mode/ace-ink.js
+MM	app/renderer/inkFile.js
+MM	app/renderer/inkProject.js
+MM	app/renderer/main.css
+MM	app/renderer/playerView.js

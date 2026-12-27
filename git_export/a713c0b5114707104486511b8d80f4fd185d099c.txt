@@ -1,0 +1,15 @@
+commit a713c0b5114707104486511b8d80f4fd185d099c
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 29 17:04:57 2022 +0100
+
+    Added Icons
+    
+    Added icons for knot menu, knots, stitches and functions
+
+M	app/renderer/index.html
+A	app/renderer/ink-icons/css/ink.css
+A	app/renderer/ink-icons/fonts/icomoon.eot
+A	app/renderer/ink-icons/fonts/icomoon.svg
+A	app/renderer/ink-icons/fonts/icomoon.ttf
+A	app/renderer/ink-icons/fonts/icomoon.woff
+M	app/renderer/navView.js

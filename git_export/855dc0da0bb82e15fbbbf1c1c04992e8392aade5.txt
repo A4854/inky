@@ -1,0 +1,9 @@
+commit 855dc0da0bb82e15fbbbf1c1c04992e8392aade5
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Sun May 29 23:00:48 2022 +0100
+
+    Revert "Added icon rotations"
+    
+    This reverts commit 3b242a9dfa6571551b295788a4aa0d0b3aa17236.
+
+M	app/renderer/ink-icons/css/ink.css

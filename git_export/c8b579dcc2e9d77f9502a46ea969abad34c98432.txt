@@ -1,0 +1,9 @@
+commit c8b579dcc2e9d77f9502a46ea969abad34c98432
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 09:43:50 2022 +0100
+
+    Live reload when changing project settings file
+
+M	app/main-process/projectWindow.js
+M	app/renderer/inkProject.js
+M	app/renderer/main.css

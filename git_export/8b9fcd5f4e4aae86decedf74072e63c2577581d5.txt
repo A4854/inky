@@ -1,0 +1,11 @@
+commit 8b9fcd5f4e4aae86decedf74072e63c2577581d5
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 15:46:43 2024 +0200
+
+    tweak build scripts
+
+M	BUILD_FOR_MAC.command
+M	app/package-lock.json
+M	app/package.json
+M	app/test/test.js
+M	resources/appdmg.json

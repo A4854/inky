@@ -1,0 +1,8 @@
+commit e82e82eb5aec4bc9c19602c1687a68838c56e1d8
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed May 15 13:42:30 2024 +0100
+
+    Fix for original title bar style, then make buttons work again. Issues popup hover state doesn't work yet though
+
+M	app/main-process/projectWindow.js
+M	app/renderer/main.css

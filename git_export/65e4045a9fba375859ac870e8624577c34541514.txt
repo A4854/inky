@@ -1,0 +1,9 @@
+commit 65e4045a9fba375859ac870e8624577c34541514
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 22 18:57:51 2022 +0100
+
+    Scroll to view added
+    
+    Added scrollIntoView calls on NavView updateCurrentKnot procedure so now the navView scrolls to the active element.
+
+M	app/renderer/navView.js

@@ -1,0 +1,7 @@
+commit 01b402ab6be393e373cb616e59f05ee7ec3d1d3b
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 16:45:38 2023 +0100
+
+    error in main.js
+
+M	app/export-for-web-template/main.js

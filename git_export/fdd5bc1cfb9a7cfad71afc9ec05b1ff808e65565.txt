@@ -1,0 +1,7 @@
+commit fdd5bc1cfb9a7cfad71afc9ec05b1ff808e65565
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed May 15 13:41:44 2024 +0100
+
+    Fix for reloading developer tools, since dialog.showMessageBox now returns a Promise
+
+M	app/main-process/appmenus.js

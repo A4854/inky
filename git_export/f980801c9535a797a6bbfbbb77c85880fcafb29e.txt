@@ -1,0 +1,9 @@
+commit f980801c9535a797a6bbfbbb77c85880fcafb29e
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Mon Jun 20 19:51:05 2022 +0100
+
+    Context Menu Updated for Electron
+
+M	app/main-process/projectWindow.js
+M	app/renderer/contextmenu.js
+M	app/renderer/index.html

@@ -1,0 +1,9 @@
+commit 3b242a9dfa6571551b295788a4aa0d0b3aa17236
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 29 20:32:46 2022 +0100
+
+    Added icon rotations
+    
+    Updated the ink.css file to include rotations and animations for the ink icons if they are a descendant of an active class.
+
+M	app/renderer/ink-icons/css/ink.css

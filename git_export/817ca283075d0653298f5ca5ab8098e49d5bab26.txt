@@ -1,0 +1,10 @@
+commit 817ca283075d0653298f5ca5ab8098e49d5bab26
+Merge: f41e056 01cc945
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 11:09:34 2022 +0100
+
+    Merge pull request #400 from XHXIAIEIN/patch-3
+    
+    Add "End of story"  i18n key for translation
+
+MM	app/renderer/controller.js

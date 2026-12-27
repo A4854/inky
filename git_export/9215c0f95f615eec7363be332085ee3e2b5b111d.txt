@@ -1,0 +1,7 @@
+commit 9215c0f95f615eec7363be332085ee3e2b5b111d
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Tue May 17 17:15:20 2022 +0100
+
+    Refresh knot browser on use of Ctrl+P (and should handle back/forth buttons, too)
+
+M	app/renderer/controller.js

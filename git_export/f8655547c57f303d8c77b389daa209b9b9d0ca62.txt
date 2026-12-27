@@ -1,0 +1,11 @@
+commit f8655547c57f303d8c77b389daa209b9b9d0ca62
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon May 13 12:26:26 2024 +0100
+
+    Option to enable and disable animation
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js
+M	app/renderer/controller.js
+M	app/renderer/playerView.js

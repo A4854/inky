@@ -1,0 +1,9 @@
+commit e2190440d769ed0308d313726495a3685779eaa1
+Author: Alexandre "allaze-eroler" Laclare <allaze-eroler@orange.fr>
+Date:   Mon Sep 4 10:45:03 2023 +0200
+
+    Update main.js with the ability to ignore empty tags.
+    
+    each time the paragraphText is checked, it will ignore those who have tags with empty text and then will simply be skipped.
+
+M	app/export-for-web-template/main.js

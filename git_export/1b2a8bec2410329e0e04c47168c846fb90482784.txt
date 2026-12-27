@@ -1,0 +1,7 @@
+commit 1b2a8bec2410329e0e04c47168c846fb90482784
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 22:59:40 2022 +0100
+
+    Better approach: only sort the file list when a new file is added, or found
+
+M	app/renderer/inkProject.js

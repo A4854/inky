@@ -1,0 +1,7 @@
+commit 8faba96338edd8845b8740db3f29a259a6ef8bf1
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 15:19:38 2022 +0100
+
+    Force .ink extension when creating new include
+
+M	app/renderer/controller.js

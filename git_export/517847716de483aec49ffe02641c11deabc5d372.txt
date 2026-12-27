@@ -1,0 +1,7 @@
+commit 517847716de483aec49ffe02641c11deabc5d372
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 11:06:22 2022 +0100
+
+    Project settings file documentation
+
+M	README.md

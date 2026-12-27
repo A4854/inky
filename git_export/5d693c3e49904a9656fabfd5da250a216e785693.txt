@@ -1,0 +1,7 @@
+commit 5d693c3e49904a9656fabfd5da250a216e785693
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Mon May 23 08:18:01 2022 +0100
+
+    List contents and functions separately
+
+M	app/renderer/navView.js

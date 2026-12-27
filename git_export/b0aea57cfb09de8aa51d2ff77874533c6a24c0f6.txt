@@ -1,0 +1,7 @@
+commit b0aea57cfb09de8aa51d2ff77874533c6a24c0f6
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Tue May 14 16:32:13 2024 +0200
+
+    remove arm64 build, it does not work
+
+M	.github/workflows/build-executables.yaml

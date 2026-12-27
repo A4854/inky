@@ -1,0 +1,9 @@
+commit e3d93f19d87777c58fe882ed16fb9a4d76927a10
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 13:28:12 2022 +0100
+
+    Robustness for recent files menu and add Clear option
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js

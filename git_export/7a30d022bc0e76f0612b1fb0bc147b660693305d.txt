@@ -1,0 +1,10 @@
+commit 7a30d022bc0e76f0612b1fb0bc147b660693305d
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Mon Jun 10 11:18:32 2024 +0100
+
+    Version of inky that's rate-limited after 1000 lines to prevent choking IPC
+
+M	app/main-process/ink/inklecate.pdb
+M	app/main-process/ink/inklecate_linux
+M	app/main-process/ink/inklecate_mac
+M	app/main-process/ink/inklecate_win.exe

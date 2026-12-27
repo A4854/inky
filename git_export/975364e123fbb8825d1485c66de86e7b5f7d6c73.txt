@@ -1,0 +1,9 @@
+commit 975364e123fbb8825d1485c66de86e7b5f7d6c73
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Mon May 2 15:18:39 2022 +0100
+
+    Fixed bug causing player to not run
+    
+    Was removing active from all classes with active, now only removed it from nav-group-item classes.
+
+M	app/renderer/navView.js

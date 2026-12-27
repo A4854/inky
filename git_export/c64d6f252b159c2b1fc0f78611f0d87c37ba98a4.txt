@@ -1,0 +1,14 @@
+commit c64d6f252b159c2b1fc0f78611f0d87c37ba98a4
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sat May 14 18:48:13 2022 +0100
+
+    Added Knot button next to menu
+    
+    Added the "Knot View" button next to the "File view" button. Pressing other button changes view, pressing button again closes sidebar.
+    Had to make "toggle" now take an argument, the id of the tag being pressed.
+
+M	app/renderer/controller.js
+M	app/renderer/index.html
+M	app/renderer/main.css
+M	app/renderer/navView.js
+M	app/renderer/toolbarView.js

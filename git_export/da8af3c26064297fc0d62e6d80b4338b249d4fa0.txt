@@ -1,0 +1,7 @@
+commit da8af3c26064297fc0d62e6d80b4338b249d4fa0
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Oct 19 09:56:52 2022 +0100
+
+    Syntax highlighting for dynamic tags
+
+M	app/renderer/ace-ink-mode/ace-ink.js

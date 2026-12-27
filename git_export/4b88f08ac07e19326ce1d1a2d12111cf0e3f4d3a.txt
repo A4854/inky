@@ -1,0 +1,7 @@
+commit 4b88f08ac07e19326ce1d1a2d12111cf0e3f4d3a
+Author: Jon Ingold <jon.ingold@inklestudios.com>
+Date:   Thu Jun 16 14:28:48 2022 +0100
+
+    don't read the column width if the side columns are animating (as it'll be wrong)
+
+M	app/renderer/navView.js

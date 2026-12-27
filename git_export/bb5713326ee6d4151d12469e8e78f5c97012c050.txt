@@ -1,0 +1,10 @@
+commit bb5713326ee6d4151d12469e8e78f5c97012c050
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 09:26:13 2022 +0100
+
+    Style instructions with custom prefixes in player view
+
+M	app/renderer/dark.css
+M	app/renderer/inkProject.js
+M	app/renderer/main.css
+M	app/renderer/playerView.js

@@ -1,0 +1,9 @@
+commit b014a34828d3d71521be2eb4fce78728204f0f42
+Merge: 0053243 73aeed0
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Wed Jun 15 10:56:37 2022 +0100
+
+    Merge pull request #398 from XHXIAIEIN/patch-1
+    
+    Create zh-CN.json
+

@@ -1,0 +1,13 @@
+commit 99d21230f5b9bdf555139cf0108aef8c80fe0126
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Sun May 22 18:35:43 2022 +0100
+
+    Made Active Knots persist when switching files
+    
+    Made it so knots are only set once when changing files and added the "Update Current Knot" to the "didSwitchToInkFile" event.
+    Also added a "GetCurrentCursorPos" function to EditorView.
+
+M	app/renderer/controller.js
+M	app/renderer/editorView.js
+M	app/renderer/inkFileSymbols.js
+M	app/renderer/navView.js

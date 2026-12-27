@@ -1,0 +1,10 @@
+commit 51560dda126c9c947b4b6ce3a7bc4bd35450e9fc
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Mon Jun 20 19:45:06 2022 +0100
+
+    Electron Update Part 1
+    
+    Window appears, ipc changed for ipcMain
+
+M	app/main-process/appmenus.js
+M	app/main-process/main.js

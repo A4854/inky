@@ -1,0 +1,14 @@
+commit 5e74567ba05a05d9fa91038d28e3ca6e88410ecf
+Author: greencloversGames <greencloversgames@gmail.com>
+Date:   Thu Jun 2 08:59:27 2022 +0100
+
+    Electron Update Run Through 1
+    
+    Updated Electron to latest version, removed "remote" being used, replaced with more communications between Renderer and Main
+
+M	app/main-process/main.js
+M	app/main-process/projectWindow.js
+M	app/renderer/contextmenu.js
+M	app/renderer/inkFile.js
+M	app/renderer/inkProject.js
+M	app/renderer/toolbarView.js

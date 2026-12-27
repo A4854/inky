@@ -1,0 +1,7 @@
+commit d033a7f05214acde87b45984b3e72da1d973d4ff
+Author: Ju / smwhr <ju@smwhr.net>
+Date:   Thu Mar 23 16:59:41 2023 +0100
+
+    zip for windows pipeline
+
+M	.github/workflows/build-executables.yaml

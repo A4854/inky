@@ -1,0 +1,8 @@
+commit 54b16f974f0e47b5ac9be5d0febd880b5c8ec152
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Thu Oct 20 07:51:34 2022 +0100
+
+    Docs update
+
+M	app/package-lock.json
+M	app/resources/Documentation/WritingWithInk.md

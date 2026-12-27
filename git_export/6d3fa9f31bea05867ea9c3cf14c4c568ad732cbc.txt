@@ -1,0 +1,9 @@
+commit 6d3fa9f31bea05867ea9c3cf14c4c568ad732cbc
+Author: Elliot <elliotherriman@gmail.com>
+Date:   Thu Nov 10 18:33:57 2022 +1100
+
+    Updated continueStory to fix issue with image tags and scrolling
+    
+    To address a recurring issue caused by image tags (discussed in issue #674), I've changed `continueStory()` to only briefly lock `storyContainer`'s height while removing choices.
+
+M	app/export-for-web-template/main.js

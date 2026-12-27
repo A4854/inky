@@ -1,0 +1,14 @@
+commit 8639d97c896eab9f2019ad7311aa34285bda64ca
+Author: Joseph Humfrey <joseph.humfrey@inklestudios.com>
+Date:   Tue May 5 12:28:01 2026 +0100
+
+    Update inklecate on Mac to use universal binary (Apple Silicon compatible) -- also enabled LFS since this new build is unfortunately 130MB
+
+A	.gitattributes
+M	.github/workflows/build-executables.yaml
+M	app/main-process/ink/inkjs-compatible/inklecate_linux
+M	app/main-process/ink/inkjs-compatible/inklecate_mac
+M	app/main-process/ink/inkjs-compatible/inklecate_win.exe
+M	app/main-process/ink/inklecate_linux
+M	app/main-process/ink/inklecate_mac
+M	app/main-process/ink/inklecate_win.exe
